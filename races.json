@@ -699,7 +699,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -3282,7 +3282,8 @@
   "scope": "india",
   "distances": [
    "5K",
-   "10K"
+   "10K",
+   "2K"
   ],
   "url": "https://indiarunning.com/event/marathon_of_other_dreams_dwarka_10_run_18396",
   "certification": "",
@@ -4392,7 +4393,8 @@
   "lastChecked": "Checked 11 Nov 2026 on geeksonfeet.com/races",
   "source": "geeksonfeet.com/races",
   "sources": [
-   "geeksonfeet.com/races"
+   "geeksonfeet.com/races",
+   "endorfin.run"
   ],
   "ctaLabel": "Official race site"
  },
@@ -9379,6 +9381,26 @@
   "scope": "india",
   "distances": [],
   "url": "https://www.endorfin.run/clubs/thepaceprojectgoa/events/44da9d48-d480-428e-b714-49d99dd52d9f",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 29 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-vadodara-junior-champions-cup-2nd-edition-2026",
+  "name": "VADODARA JUNIOR CHAMPIONS CUP – 2ND EDITION 2026",
+  "city": "",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/f25e1452-1b6c-4a43-b308-486a11ac6fbf",
   "certification": "",
   "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 29 Nov 2026 on endorfin.run",
