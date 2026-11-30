@@ -1,14 +1,7 @@
 {
- "fetchedAt": "2026-11-30T03:30:54.950Z",
+ "fetchedAt": "2026-11-30T19:24:12.669Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
-  {
-   "title": "'After my victory, my village got electricity from govt': Kenya's Sawe",
-   "url": "https://timesofindia.indiatimes.com/sports/more-sports/athletics/after-my-victory-my-village-got-electricity-from-govt-kenyas-sabastian-sawe-the-first-man-to-run-the-marathon-under-two-hours/articleshow/136279644.cms",
-   "date": "2026-11-30",
-   "published": "2026-11-30T02:41:26.000Z",
-   "source": "Times of India Sports"
-  },
   {
    "title": "Tirtha Kumar Pun sets course record to win Adani Ahmedabad Marathon",
    "url": "https://thebridge.in/marathon/tirtha-kumar-pun-course-record-adani-ahmedabad-marathon-58530",
@@ -40,24 +33,24 @@
  ],
  "global": [
   {
-   "title": "Marathon Training Used to Stress Me Out. This One Adjustment Changed Everything.",
-   "url": "https://www.runnersworld.com/training/a74557143/marathon-training-stress-free/",
-   "date": "2026-11-29",
-   "published": "2026-11-29T17:10:25.000Z",
-   "source": "Runner's World"
-  },
-  {
    "title": "Editor-Favorite Running Shoes Are Marked Down on Amazon for Cyber Monday—Save on Brooks, Asics, Saucony, and More",
    "url": "https://www.runnersworld.com/gear/g73747156/best-amazon-running-shoe-deals/",
-   "date": "2026-11-27",
-   "published": "2026-11-27T15:49:00.000Z",
+   "date": "2026-11-30",
+   "published": "2026-11-30T15:10:00.000Z",
    "source": "Runner's World"
   },
   {
    "title": "Score Gear of the Year Winner Adidas Adizero Evo SL on Sale for Cyber Monday, Plus Tons More Shoe Deals",
    "url": "https://www.runnersworld.com/gear/g70222395/best-running-shoe-deals-2026/",
-   "date": "2026-11-27",
-   "published": "2026-11-27T16:29:00.000Z",
+   "date": "2026-11-30",
+   "published": "2026-11-30T15:31:00.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Marathon Training Used to Stress Me Out. This One Adjustment Changed Everything.",
+   "url": "https://www.runnersworld.com/training/a74557143/marathon-training-stress-free/",
+   "date": "2026-11-29",
+   "published": "2026-11-29T17:10:25.000Z",
    "source": "Runner's World"
   },
   {
@@ -73,27 +66,6 @@
    "date": "2026-11-25",
    "published": "2026-11-25T17:02:24.000Z",
    "source": "Runner's World"
-  },
-  {
-   "title": "Williams and Wharton win Kendal trail 10km",
-   "url": "https://athleticsweekly.com/results/multi-terrain/williams-and-wharton-win-kendal-trail-10km-1040014171/",
-   "date": "2026-11-24",
-   "published": "2026-11-24T12:28:52.000Z",
-   "source": "Athletics Weekly"
-  },
-  {
-   "title": "Liverpool mud awaits as Belgrade places go on the line",
-   "url": "https://athleticsweekly.com/news/meetings/liverpool-mud-awaits-as-belgrade-places-go-on-the-line-1040014170/",
-   "date": "2026-11-24",
-   "published": "2026-11-24T15:42:12.000Z",
-   "source": "Athletics Weekly"
-  },
-  {
-   "title": "Doha Marathon by Ooredoo earns World Athletics Platinum Label",
-   "url": "https://athleticsweekly.com/aw-promotion/doha-marathon-by-ooredoo-earns-world-athletics-platinum-label-1040014175/",
-   "date": "2026-11-24",
-   "published": "2026-11-24T16:41:34.000Z",
-   "source": "Athletics Weekly"
   },
   {
    "title": "This Is the Minimum Amount of Time You Need After a Half Marathon to Run Your Next Race",

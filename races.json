@@ -699,7 +699,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -2456,7 +2456,7 @@
   ],
   "url": "https://indiarunning.com/event/dosti_thane_half_marathon_5th_edition_30911",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Play Free Sport India).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -3615,7 +3615,11 @@
   "dateText": "31 Jan 2027",
   "month": "2027-01",
   "scope": "india",
-  "distances": [],
+  "distances": [
+   "1K",
+   "3K",
+   "5K"
+  ],
   "url": "https://indiarunning.com/event/kidzathon_pune_marathon_2k27_28304",
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Uriel Kids).",
@@ -8503,7 +8507,7 @@
   "distances": [],
   "url": "https://indiarunning.com/event/kleinetics_kommando_challenge_s6_40675",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Kleinetics DataSports PVT LTD).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 23 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -9488,6 +9492,235 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-juggernaut-rave-run",
+  "name": "Juggernaut Rave Run",
+  "city": "Bhubaneswar",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "1 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/bae-run-club/events/9db8cb1c-6dcb-4bea-af17-0c15665cb008",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-gpx-file-analysis-and-navigation-for-trails",
+  "name": "GPX File Analysis and Navigation for Trails",
+  "city": "Pune",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "1 Dec 2026",
+  "month": "2026-12",
+  "scope": "pune",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/westernghatsrunning/events/59c1a762-405f-470a-992d-7b07f6ed8c85",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-varkala-3k-community-run",
+  "name": "Varkala 3K Community Run",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "1 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/delhiruncollective/events/a49ca567-0df2-48cc-bc26-d76d0ddb147b",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-coffee-run",
+  "name": "The Coffee Run",
+  "city": "Navi Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "4 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/daudadda/events/e7d624ce-b6e0-42f1-a3cf-ab8d20391e3e",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-manotsava-2026-festival",
+  "name": "Manotsava 2026 Festival",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "4 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sistersinsweat-in/events/b4bdd936-5771-4597-8d64-ac24cbbb020f",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sis-x-push-sports-cricket-coached-session",
+  "name": "SIS x Push Sports Cricket Coached Session",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sistersinsweat-in/events/52ee19b6-21d3-4dcd-aecf-24af7e708e2f",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-lock-in-winter-arc-workout",
+  "name": "The Lock In - Winter Arc Workout",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/striderunclub/events/0e6516ee-797a-411d-9d23-cd19df2191cb",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-hrc-arc-10k",
+  "name": "The HRC Arc - 10K",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/hydra-run-club/events/d1f75663-55d6-4632-a296-eef68f5f7df3",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 30 Nov 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-seniorcitizenwellnessprogrampune12thdecember2026-37367",
+  "name": "Senior citizen wellness program - Pune- 12th December 2026",
+  "city": "Pune University",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/seniorcitizenwellnessprogrampune12thdecember2026-37367",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "lastChecked": "Checked 30 Nov 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kivoindia_half_marathon__run_for_crime_free_india_43203",
+  "name": "KivoIndia Half Marathon - Run for Crime Free India",
+  "city": "Dwarka",
+  "state": "Delhi",
+  "zone": "North",
+  "dateText": "21 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "21K"
+  ],
+  "url": "https://indiarunning.com/event/kivoindia_half_marathon__run_for_crime_free_india_43203",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: KivoIndia Events).",
+  "lastChecked": "Checked 30 Nov 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-velachery_womens_day_run_17364",
+  "name": "VELACHERY WOMEN'S DAY RUN",
+  "city": "Subramaniam Colony",
+  "state": "Tamil Nadu",
+  "zone": "South",
+  "dateText": "13 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/velachery_womens_day_run_17364",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: VINCERA SPORTS).",
+  "lastChecked": "Checked 30 Nov 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
   ]
  }
 ]
