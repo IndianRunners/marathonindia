@@ -1,7 +1,14 @@
 {
- "fetchedAt": "2026-11-29T15:39:33.224Z",
+ "fetchedAt": "2026-11-30T03:30:54.950Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
+  {
+   "title": "'After my victory, my village got electricity from govt': Kenya's Sawe",
+   "url": "https://timesofindia.indiatimes.com/sports/more-sports/athletics/after-my-victory-my-village-got-electricity-from-govt-kenyas-sabastian-sawe-the-first-man-to-run-the-marathon-under-two-hours/articleshow/136279644.cms",
+   "date": "2026-11-30",
+   "published": "2026-11-30T02:41:26.000Z",
+   "source": "Times of India Sports"
+  },
   {
    "title": "Tirtha Kumar Pun sets course record to win Adani Ahmedabad Marathon",
    "url": "https://thebridge.in/marathon/tirtha-kumar-pun-course-record-adani-ahmedabad-marathon-58530",
@@ -15,13 +22,6 @@
    "date": "2026-11-29",
    "published": "2026-11-29T10:41:11.000Z",
    "source": "Hindustan Times Sports"
-  },
-  {
-   "title": "World 25K Kolkata 2026: Lasoi, Azimeraw headline a strong field",
-   "url": "https://sportstar.thehindu.com/athletics/lasoi-azimeraw-major-names-world-25k-kolkata-2026-prize-money-details/article71750485.ece",
-   "date": "2026-11-27",
-   "published": "2026-11-27T11:22:32.000Z",
-   "source": "Sportstar (The Hindu)"
   },
   {
    "title": "Puri to host India's first coastal road+sand marathon in December",
@@ -40,14 +40,21 @@
  ],
  "global": [
   {
-   "title": "Editor-Favorite Running Shoes Are Marked Down on Amazon for Black Friday—Save on Brooks, Asics, Saucony, and More",
+   "title": "Marathon Training Used to Stress Me Out. This One Adjustment Changed Everything.",
+   "url": "https://www.runnersworld.com/training/a74557143/marathon-training-stress-free/",
+   "date": "2026-11-29",
+   "published": "2026-11-29T17:10:25.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Editor-Favorite Running Shoes Are Marked Down on Amazon for Cyber Monday—Save on Brooks, Asics, Saucony, and More",
    "url": "https://www.runnersworld.com/gear/g73747156/best-amazon-running-shoe-deals/",
    "date": "2026-11-27",
    "published": "2026-11-27T15:49:00.000Z",
    "source": "Runner's World"
   },
   {
-   "title": "Score Gear of the Year Winner Adidas Adizero Evo SL on Sale for Black Friday, Plus Tons More Shoe Deals",
+   "title": "Score Gear of the Year Winner Adidas Adizero Evo SL on Sale for Cyber Monday, Plus Tons More Shoe Deals",
    "url": "https://www.runnersworld.com/gear/g70222395/best-running-shoe-deals-2026/",
    "date": "2026-11-27",
    "published": "2026-11-27T16:29:00.000Z",
