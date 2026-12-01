@@ -123,7 +123,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 30 Nov 2026 on the registration page",
+  "lastChecked": "Fees re-checked 1 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -699,7 +699,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -2431,7 +2431,7 @@
   ],
   "url": "https://indiarunning.com/event/nammude_run_calicut__south_edition_21419",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: TE SPORTS).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -5617,8 +5617,8 @@
   "id": "end-hyrox-simulation",
   "name": "HYROX Simulation",
   "city": "Ahmedabad",
-  "state": "",
-  "zone": "",
+  "state": "Karnataka",
+  "zone": "South",
   "sport": "run",
   "dateText": "14 Nov 2026",
   "month": "2026-11",
@@ -5626,11 +5626,12 @@
   "distances": [],
   "url": "https://www.endorfin.run/clubs/runcrew-in/events/804e06a2-582c-4cd2-9065-4216e475264b",
   "certification": "",
-  "note": "Listed on Endorfin; details per the event page.",
+  "note": "Listed on indiarunning.com (organiser: Book of Youth).",
   "lastChecked": "Checked 12 Nov 2026 on endorfin.run",
   "source": "endorfin.run",
   "sources": [
-   "endorfin.run"
+   "endorfin.run",
+   "indiarunning.com"
   ]
  },
  {
@@ -9718,6 +9719,49 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: VINCERA SPORTS).",
   "lastChecked": "Checked 30 Nov 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "end-happy-feet-run-third-wave-coffee-film-nagar",
+  "name": "Happy Feet Run @ Third Wave Coffee, Film Nagar",
+  "city": "Hyderabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/HFR51226",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-navimumbairun2027-29512",
+  "name": "Navi Mumbai Run 2027",
+  "city": "CBD Belapur",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "23 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://indiarunning.com/event/navimumbairun2027-29512",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Rotary Club of Navi Mumbai).",
+  "lastChecked": "Checked 1 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"

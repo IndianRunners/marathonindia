@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T19:24:12.669Z",
+ "fetchedAt": "2026-12-01T10:58:45.957Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -22,16 +22,16 @@
    "date": "2026-11-26",
    "published": "2026-11-26T07:31:24.000Z",
    "source": "The Bridge"
-  },
-  {
-   "title": "Zoning in on ‘Zone Compression’",
-   "url": "https://www.geeksonfeet.com/posts/finding-next-percent-zone-compression/",
-   "date": "2026-11-24",
-   "published": "2026-11-24T00:00:00.000Z",
-   "source": "Geeks on Feet"
   }
  ],
  "global": [
+  {
+   "title": "Firm foundation: why Beth Potter is a better runner as a triathlete",
+   "url": "https://athleticsweekly.com/news/opinion/firm-foundation-why-beth-potter-is-a-better-runner-as-a-triathlete-1040014181/",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:00:54.000Z",
+   "source": "Athletics Weekly"
+  },
   {
    "title": "Editor-Favorite Running Shoes Are Marked Down on Amazon for Cyber Monday—Save on Brooks, Asics, Saucony, and More",
    "url": "https://www.runnersworld.com/gear/g73747156/best-amazon-running-shoe-deals/",
@@ -52,13 +52,6 @@
    "date": "2026-11-29",
    "published": "2026-11-29T17:10:25.000Z",
    "source": "Runner's World"
-  },
-  {
-   "title": "Sam Atkin lands Manchester Road Race win on debut",
-   "url": "https://athleticsweekly.com/news/sam-atkin-lands-manchester-road-race-win-on-debut-1040014198/",
-   "date": "2026-11-26",
-   "published": "2026-11-26T20:49:31.000Z",
-   "source": "Athletics Weekly"
   },
   {
    "title": "‘Just a Guy With a Boat on His Head’: He’s Running 52 Marathons in 52 Weeks—While Carrying a Canoe Every Step",
@@ -86,13 +79,6 @@
    "url": "https://www.runnersworld.com/news/a74491346/roberta-groner-olympic-marathon-trials-nyc/",
    "date": "2026-11-20",
    "published": "2026-11-20T20:48:23.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "U.S. Women Could Be Upgraded to World Half Marathon Gold After Kenyan Runner’s EPO Ban",
-   "url": "https://www.runnersworld.com/news/a74481360/world-half-marathon-american-women-upgraded/",
-   "date": "2026-11-19",
-   "published": "2026-11-19T21:57:36.000Z",
    "source": "Runner's World"
   },
   {
