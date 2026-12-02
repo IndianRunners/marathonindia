@@ -123,7 +123,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 1 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 2 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -616,12 +616,13 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K"
+   "50K",
+   "Ultra"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -699,7 +700,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -9762,6 +9763,93 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Rotary Club of Navi Mumbai).",
   "lastChecked": "Checked 1 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisna_diamond_marathon_2027__run_for_swachh_bharat_23678",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT",
+  "city": "Hussain Sagar",
+  "state": "Telangana",
+  "zone": "South",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisna_diamond_marathon_2027__run_for_swachh_bharat_23678",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Global Events ).",
+  "lastChecked": "Checked 2 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-daily_world_marathon_2027__6th_edition_56680",
+  "name": "Daily World Marathon 2027 - 6th Edition",
+  "city": "Capitol Complex",
+  "state": "Chandigarh",
+  "zone": "North",
+  "dateText": "24 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://indiarunning.com/event/daily_world_marathon_2027__6th_edition_56680",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Daily World).",
+  "lastChecked": "Checked 2 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-namma_chennai_juniorthon_5th_edtion_47201",
+  "name": "NAMMA CHENNAI JUNIORTHON 5TH EDTION",
+  "city": "Sastri Nagar",
+  "state": "Tamil Nadu",
+  "zone": "South",
+  "dateText": "31 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/namma_chennai_juniorthon_5th_edtion_47201",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: BALAJI RAMKUMAR).",
+  "lastChecked": "Checked 2 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-test_event_fitpage_28510",
+  "name": "The Feed India Run 2027",
+  "city": "NICE Ring Road",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "20 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/test_event_fitpage_28510",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "lastChecked": "Checked 2 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
