@@ -1,12 +1,26 @@
 {
- "fetchedAt": "2026-12-02T12:31:47.135Z",
+ "fetchedAt": "2026-12-03T16:41:37.220Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
-   "title": "IndianOil Navy half marathon 2026: A special run for a special purpose",
+   "title": "World Triathlon and HYROX Join Forces in Landmark Partnership to Globalise Hybrid Racing",
+   "url": "https://www.triathlonindia.com/latest/news/world-triathlon-and-hyrox-join-forces-in-landmark-partnership-to-globalise-hybri",
+   "date": "2026-12-03",
+   "published": "2026-12-03T00:56:11.303Z",
+   "source": "Indian Triathlon Federation"
+  },
+  {
+   "title": "India Shine at 2026 Asia Triathlon Sprint Championships in Aqaba",
+   "url": "https://www.triathlonindia.com/latest/news/india-shine-at-2026-asia-triathlon-sprint-championships-in-aqaba",
+   "date": "2026-12-03",
+   "published": "2026-12-03T01:06:09.182Z",
+   "source": "Indian Triathlon Federation"
+  },
+  {
+   "title": "IndianOil Navy Half Marathon 2026: A special run for a special purpose",
    "url": "https://sportstar.thehindu.com/athletics/indian-oil-navy-half-marathon-2026-winners-mumbai-run/article71765252.ece",
-   "date": "2026-12-02",
-   "published": "2026-12-02T11:02:30.000Z",
+   "date": "2026-12-03",
+   "published": "2026-12-03T09:28:29.000Z",
    "source": "Sportstar (The Hindu)"
   },
   {
@@ -15,22 +29,29 @@
    "date": "2026-11-29",
    "published": "2026-11-29T12:55:01.000Z",
    "source": "The Bridge"
-  },
-  {
-   "title": "Puri to host India's first coastal road+sand marathon in December",
-   "url": "https://thebridge.in/marathon/puri-to-host-indias-first-coastal-roadsand-marathon-in-december-58489",
-   "date": "2026-11-26",
-   "published": "2026-11-26T07:31:24.000Z",
-   "source": "The Bridge"
   }
  ],
  "global": [
   {
-   "title": "What really decides a marathon?",
-   "url": "https://athleticsweekly.com/aw-promotion/what-really-decides-a-marathon-1040014300/",
-   "date": "2026-12-02",
-   "published": "2026-12-02T10:07:18.000Z",
+   "title": "All in his stride: Andreas Almgren on New York, Birmingham and what comes next",
+   "url": "https://athleticsweekly.com/news/all-in-his-stride-andreas-almgren-on-new-york-birmingham-and-what-comes-next-1040014182/",
+   "date": "2026-12-03",
+   "published": "2026-12-03T11:00:49.000Z",
    "source": "Athletics Weekly"
+  },
+  {
+   "title": "Is Mileage the Biggest Predictor of Marathon Performance Success? Here’s What Experts Want You to Know",
+   "url": "https://www.runnersworld.com/training/a74568473/biggest-predictor-of-marathon-finish-time/",
+   "date": "2026-12-02",
+   "published": "2026-12-02T17:25:17.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "The Best Spring Marathons to Run in 2027",
+   "url": "https://www.runnersworld.com/races-places/a69286882/spring-marathons/",
+   "date": "2026-12-02",
+   "published": "2026-12-02T17:59:00.000Z",
+   "source": "Runner's World"
   },
   {
    "title": "25-Year-Old Philadelphia Marathon Runner Dies After Suspected Rhabdomyolysis Complications",
@@ -65,20 +86,6 @@
    "url": "https://www.runnersworld.com/news/a74524099/canoe-marathon-runner-public-lands/",
    "date": "2026-11-25",
    "published": "2026-11-25T17:02:24.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "This Is the Minimum Amount of Time You Need After a Half Marathon to Run Your Next Race",
-   "url": "https://www.runnersworld.com/training/a74482188/half-marathon-recovery-next-race/",
-   "date": "2026-11-23",
-   "published": "2026-11-23T18:17:51.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Here Are the Results from the 2026 Philadelphia Marathon",
-   "url": "https://www.runnersworld.com/news/a74500825/2026-philadelphia-marathon-results-tracking/",
-   "date": "2026-11-22",
-   "published": "2026-11-22T14:45:28.000Z",
    "source": "Runner's World"
   },
   {
