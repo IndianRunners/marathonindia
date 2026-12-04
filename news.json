@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-04T11:06:04.245Z",
+ "fetchedAt": "2026-12-04T22:03:39.980Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -32,6 +32,13 @@
   }
  ],
  "global": [
+  {
+   "title": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier",
+   "url": "https://www.runnersworld.com/training/a74580666/how-to-prepare-for-half-marathon-training/",
+   "date": "2026-12-04",
+   "published": "2026-12-04T17:43:05.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "The 10 Best Trail Running Shoes for Trails, Gravel, and More",
    "url": "https://www.runnersworld.com/gear/a22115120/best-trail-running-shoes/",
@@ -100,13 +107,6 @@
    "url": "https://www.runnersworld.com/training/a74557143/marathon-training-stress-free/",
    "date": "2026-11-29",
    "published": "2026-11-29T17:10:25.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "‘Just a Guy With a Boat on His Head’: He’s Running 52 Marathons in 52 Weeks—While Carrying a Canoe Every Step",
-   "url": "https://www.runnersworld.com/news/a74524099/canoe-marathon-runner-public-lands/",
-   "date": "2026-11-25",
-   "published": "2026-11-25T17:02:24.000Z",
    "source": "Runner's World"
   },
   {
