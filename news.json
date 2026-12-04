@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03T16:41:37.220Z",
+ "fetchedAt": "2026-12-04T11:06:04.245Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -33,10 +33,31 @@
  ],
  "global": [
   {
+   "title": "The 10 Best Trail Running Shoes for Trails, Gravel, and More",
+   "url": "https://www.runnersworld.com/gear/a22115120/best-trail-running-shoes/",
+   "date": "2026-12-03",
+   "published": "2026-12-03T19:24:19.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "This Major City Will Trim Down Its 2027 Marathon Calendar By 40% After a Surge in Resident Complaints",
+   "url": "https://www.runnersworld.com/news/a74603250/seoul-downtown-marathon-restrictions/",
+   "date": "2026-12-03",
+   "published": "2026-12-03T21:25:44.000Z",
+   "source": "Runner's World"
+  },
+  {
    "title": "All in his stride: Andreas Almgren on New York, Birmingham and what comes next",
    "url": "https://athleticsweekly.com/news/all-in-his-stride-andreas-almgren-on-new-york-birmingham-and-what-comes-next-1040014182/",
    "date": "2026-12-03",
    "published": "2026-12-03T11:00:49.000Z",
+   "source": "Athletics Weekly"
+  },
+  {
+   "title": "Can the women&#039;s world marathon record be broken in Valencia?",
+   "url": "https://athleticsweekly.com/news/can-the-womens-world-marathon-record-be-broken-in-valencia-1040014306/",
+   "date": "2026-12-03",
+   "published": "2026-12-03T17:39:40.000Z",
    "source": "Athletics Weekly"
   },
   {

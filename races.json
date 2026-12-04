@@ -123,7 +123,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 3 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 4 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -700,7 +700,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -2958,7 +2958,9 @@
   "month": "2026-12",
   "scope": "india",
   "distances": [
-   "3K"
+   "3K",
+   "1K",
+   "2K"
   ],
   "url": "https://indiarunning.com/event/christmaskidsmarathonmalad-48319",
   "certification": "",
@@ -10123,6 +10125,199 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Firefly Events).",
   "lastChecked": "Checked 3 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "end-zhor-again-fred-again-listening-party",
+  "name": "Zhor Again - Fred Again Listening Party",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "4 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/zhorrunning/events/39d2b050-2ff4-4351-81c3-982ee3915c13",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 4 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-evolve-women-s-health-weekend",
+  "name": "Evolve Women’s Health Weekend",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "4 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sweatlikeagirl/events/42ce4f22-4646-4b33-a9af-b3909da1ad85",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 4 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-hunt-run-weekend-edition",
+  "name": "Hunt & Run Weekend Edition",
+  "city": "Chennai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/vamos-run-club/events/ea1edc35-c304-4e36-abc0-4f1c007b7aa4",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 4 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-steady-pace-7k",
+  "name": "Steady Pace 7K",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/therunbayclub/events/192daec6-7578-4577-aeb2-159caf654207",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 4 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-all-girls-5k-run",
+  "name": "All Girls 5K Run",
+  "city": "Thane",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/rukna-manahai/events/929c4053-991f-4014-b0cc-f4ded3f5ced2",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 4 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-mumbai-miles-moshpit",
+  "name": "Mumbai Miles Moshpit",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/bhagclub/events/d7a7aed9-f332-47e0-9d8d-cc40d79fff7d",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 4 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-beyond_limits__virtual_run__walk_challenge_2026_24752",
+  "name": "Beyond Limits - Virtual Run & Walk Challenge 2026",
+  "city": "Anywhere",
+  "state": "",
+  "zone": "",
+  "dateText": "1 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "7K",
+   "10K",
+   "15K",
+   "21K"
+  ],
+  "url": "https://indiarunning.com/event/beyond_limits__virtual_run__walk_challenge_2026_24752",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Stepout2play Sports Tech Private Limited).",
+  "lastChecked": "Checked 4 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-holi_utsav_fitness_run_71605",
+  "name": "Holi Utsav Fitness Run",
+  "city": "Godrej Mangroves Area",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "21 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "1K",
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/holi_utsav_fitness_run_71605",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Sukarma Events).",
+  "lastChecked": "Checked 4 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-babasaheb_ambedkar_tribute_run_for_equality_79922",
+  "name": "Babasaheb Ambedkar Tribute Run for Equality",
+  "city": "Godrej Mangroves Area",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "11 Apr 2027",
+  "month": "2027-04",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/babasaheb_ambedkar_tribute_run_for_equality_79922",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Sukarma Events).",
+  "lastChecked": "Checked 4 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
