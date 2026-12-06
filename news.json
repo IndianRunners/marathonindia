@@ -1,7 +1,14 @@
 {
- "fetchedAt": "2026-12-06T03:18:58.491Z",
+ "fetchedAt": "2026-12-06T15:46:11.074Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
+  {
+   "title": "Joshua Cheptegei takes first career marathon win in Shanghai",
+   "url": "https://sportstar.thehindu.com/athletics/joshua-cheptegei-shanghai-marathon-first-career-win-humid-conditions/article71783411.ece",
+   "date": "2026-12-06",
+   "published": "2026-12-06T09:23:27.000Z",
+   "source": "Sportstar (The Hindu)"
+  },
   {
    "title": "World Triathlon and HYROX Join Forces in Landmark Partnership to Globalise Hybrid Racing",
    "url": "https://www.triathlonindia.com/latest/news/world-triathlon-and-hyrox-join-forces-in-landmark-partnership-to-globalise-hybri",
@@ -15,16 +22,37 @@
    "date": "2026-12-03",
    "published": "2026-12-03T01:06:09.182Z",
    "source": "Indian Triathlon Federation"
-  },
-  {
-   "title": "Tirtha Kumar Pun sets course record to win Adani Ahmedabad Marathon",
-   "url": "https://thebridge.in/marathon/tirtha-kumar-pun-course-record-adani-ahmedabad-marathon-58530",
-   "date": "2026-11-29",
-   "published": "2026-11-29T12:55:01.000Z",
-   "source": "The Bridge"
   }
  ],
  "global": [
+  {
+   "title": "These Are the World’s Fastest Marathoners",
+   "url": "https://www.runnersworld.com/races-places/a20823734/these-are-the-worlds-fastest-marathoners-and-marathon-courses/",
+   "date": "2026-12-06",
+   "published": "2026-12-06T11:13:16.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Here Are the Results from the 2026 Valencia Marathon",
+   "url": "https://www.runnersworld.com/news/a74621270/2026-valencia-marathon-results/",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:34:15.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Cheptegei lands first marathon win in Shanghai",
+   "url": "https://athleticsweekly.com/news/cheptegei-lands-first-marathon-win-in-shanghai-1040014317/",
+   "date": "2026-12-06",
+   "published": "2026-12-06T08:31:18.000Z",
+   "source": "Athletics Weekly"
+  },
+  {
+   "title": "Agnes Jebet Ngetich stars on marathon debut in Valencia",
+   "url": "https://athleticsweekly.com/news/agnes-jebet-ngetich-stars-on-her-marathon-debut-in-valencia-1040014320/",
+   "date": "2026-12-06",
+   "published": "2026-12-06T11:10:52.000Z",
+   "source": "Athletics Weekly"
+  },
   {
    "title": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier",
    "url": "https://www.runnersworld.com/training/a74580666/how-to-prepare-for-half-marathon-training/",
