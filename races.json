@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 6 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 7 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -702,7 +702,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -2563,11 +2563,12 @@
   "distances": [],
   "url": "https://indiarunning.com/event/arunachal_run__international_mountain_day_2026_19847",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: RJ14 Sports).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -4398,7 +4399,8 @@
   "lastChecked": "Checked 11 Nov 2026 on geeksonfeet.com/races",
   "source": "geeksonfeet.com/races",
   "sources": [
-   "geeksonfeet.com/races"
+   "geeksonfeet.com/races",
+   "endorfin.run"
   ],
   "ctaLabel": "Official race site"
  },
@@ -5296,7 +5298,7 @@
  {
   "id": "end-mission-green-telangana-run-2026",
   "name": "Mission Green Telangana Run 2026",
-  "city": "",
+  "city": "Sanjeevaiah Park",
   "state": "",
   "zone": "",
   "sport": "run",
@@ -8784,11 +8786,12 @@
   ],
   "url": "https://indiarunning.com/event/athnavvirtualrun2026-32430",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: ATHNAV INTEGRATED SOLUTIONS PRIVATE LIMITED).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 26 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -10869,6 +10872,26 @@
   "certification": "",
   "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 6 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-trivia-night-with-verandah-rum-ros",
+  "name": "Trivia Night with Verandah & Rum & Rosé",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "10 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sistersinsweat-in/events/ec10b6f1-afa5-4764-8428-f83a78641a45",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
