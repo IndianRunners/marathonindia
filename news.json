@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-07T03:33:48.885Z",
+ "fetchedAt": "2026-12-07T19:47:13.817Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
-   "title": "Joshua Cheptegei takes first career marathon win in Shanghai",
-   "url": "https://sportstar.thehindu.com/athletics/joshua-cheptegei-shanghai-marathon-first-career-win-humid-conditions/article71783411.ece",
-   "date": "2026-12-06",
-   "published": "2026-12-06T09:23:27.000Z",
-   "source": "Sportstar (The Hindu)"
+   "title": "How can you qualify for Hyrox, UTMB and Ironman 70.3 world c'ships?",
+   "url": "https://thebridge.in/others/how-qualify-hyrox-utmb-ironman-world-cships-58621",
+   "date": "2026-12-07",
+   "published": "2026-12-07T14:27:30.000Z",
+   "source": "The Bridge"
   },
   {
    "title": "World Triathlon and HYROX Join Forces in Landmark Partnership to Globalise Hybrid Racing",
@@ -25,6 +25,13 @@
   }
  ],
  "global": [
+  {
+   "title": "15 Fun Half Marathons to Run in 2026",
+   "url": "https://www.runnersworld.com/races-places/a74629773/fun-half-marathons-to-run/",
+   "date": "2026-12-07",
+   "published": "2026-12-07T14:24:02.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "These Are the World’s Fastest Marathoners",
    "url": "https://www.runnersworld.com/races-places/a20823734/these-are-the-worlds-fastest-marathoners-and-marathon-courses/",
@@ -89,13 +96,6 @@
    "source": "Runner's World"
   },
   {
-   "title": "Can the women&#039;s world marathon record be broken in Valencia?",
-   "url": "https://athleticsweekly.com/news/can-the-womens-world-marathon-record-be-broken-in-valencia-1040014306/",
-   "date": "2026-12-03",
-   "published": "2026-12-03T17:39:40.000Z",
-   "source": "Athletics Weekly"
-  },
-  {
    "title": "Is Mileage the Biggest Predictor of Marathon Performance Success? Here’s What Experts Want You to Know",
    "url": "https://www.runnersworld.com/training/a74568473/biggest-predictor-of-marathon-finish-time/",
    "date": "2026-12-02",
@@ -114,13 +114,6 @@
    "url": "https://www.runnersworld.com/news/a74579650/25-year-old-philadelphia-marathon-runner-dies-after-suspected-rhabdomyolysis-complications/",
    "date": "2026-12-01",
    "published": "2026-12-01T20:14:44.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Editor-Favorite Running Shoes Are Marked Down on Amazon for Cyber Monday—Save on Brooks, Asics, Saucony, and More",
-   "url": "https://www.runnersworld.com/gear/g73747156/best-amazon-running-shoe-deals/",
-   "date": "2026-11-30",
-   "published": "2026-11-30T15:10:00.000Z",
    "source": "Runner's World"
   },
   {

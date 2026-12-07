@@ -32,7 +32,7 @@
   "name": "Pune International Marathon",
   "city": "Pune",
   "state": "Maharashtra",
-  "dateText": "6 Dec 2026",
+  "dateText": "6 Dec 2026 Past race",
   "month": "2026-12",
   "scope": "pune",
   "distances": [
@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Official race site"
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -70,7 +70,7 @@
    "Full"
   ],
   "url": "https://bajajpunemarathon.com/",
-  "certification": "WA course cert: half, 10K and 5K to 2027 (full not listed; route tbc)",
+  "certification": "WA course cert: half, 10K and 5K to 2027 (full not listed; route tbc) · AIMS member",
   "lastChecked": "Last checked 6 Oct 2026",
   "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
   "hasDiscount": false,
@@ -528,7 +528,7 @@
   "name": "Dudhsagar Ultra Trail",
   "city": "Kolem",
   "state": "Goa",
-  "dateText": "6 Dec 2026",
+  "dateText": "6 Dec 2026 Past race",
   "month": "2026-12",
   "scope": "india ultra",
   "distances": [
@@ -702,7 +702,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -10895,6 +10895,209 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-women-only-steady-pace-5k",
+  "name": "Women Only Steady Pace 5K",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "9 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/therunbayclub/events/d2c76c16-f698-43b0-a27c-69eba35c4e3f",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sis-x-verandah-x-the-rum-ros-trivia-co-trivia-night",
+  "name": "SIS x Verandah x The Rum & Rosé Trivia Co. Trivia Night",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "10 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sistersinsweat-in/events/ec10b6f1-afa5-4764-8428-f83a78641a45",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-manhunt",
+  "name": "Manhunt",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "11 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/hydra-run-club/events/c6d70802-37e9-43cf-80fb-6aa5330fedc3",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sisters-only-run",
+  "name": "Sisters Only Run",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sistersinsweat-in/events/926aa27e-0af4-48f4-a554-2c8dddd490f1",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-run-f1-simulator-session",
+  "name": "Run & F1 Simulator Session",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/frcsurat/events/b417df18-cae7-46c2-9a72-85769a114b25",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-one-last-time-for-2026",
+  "name": "One Last Time For 2026",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/cadancerunclub/events/11a28085-5477-4fe8-877c-49d1442a0f54",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-fred-again-shakeout-run",
+  "name": "Fred Again Shakeout Run",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/mile-runclub/events/3792c81a-04a4-4ba3-84b4-73b64b49143b",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 7 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-cubbonparkrunwithpacex-33847",
+  "name": "Cubbon Park Run with PaceX",
+  "city": "Ambedkar Veedhi",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "20 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "2.5K",
+   "5K",
+   "7K"
+  ],
+  "url": "https://indiarunning.com/event/cubbonparkrunwithpacex-33847",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Book of Youth).",
+  "lastChecked": "Checked 7 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-amdavad_10km_marathon_2027__neat_everyday_20192",
+  "name": "Ahmedabad 10KM Marathon 2027 - Neat Everyday",
+  "city": "AMC Ground, Rajpath Club Road",
+  "state": "Gujarat",
+  "zone": "West",
+  "dateText": "31 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "10K"
+  ],
+  "url": "https://events.neateveryday.com/events/ahmedabad-10km-run-2027",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Neat Everyday).",
+  "lastChecked": "Checked 7 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-womens_day_run_57318",
+  "name": "Women's Day Run",
+  "city": "Sarjapura",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "7 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/womens_day_run_57318",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Karunavayu Foundation).",
+  "lastChecked": "Checked 7 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
   ]
  }
 ]
