@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 7 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 8 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -702,7 +702,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -11095,6 +11095,27 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Karunavayu Foundation).",
   "lastChecked": "Checked 7 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-asics_ekiden_india_2027_40331",
+  "name": "ASICS EKIDEN India Run 2027",
+  "city": "India Gate",
+  "state": "Delhi",
+  "zone": "North",
+  "dateText": "21 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "10K"
+  ],
+  "url": "https://asics-ekiden-india.com",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: ASICS India Private Limited).",
+  "lastChecked": "Checked 8 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"

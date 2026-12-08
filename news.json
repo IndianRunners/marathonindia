@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T19:47:13.817Z",
+ "fetchedAt": "2026-12-08T07:46:20.935Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -30,6 +30,13 @@
    "url": "https://www.runnersworld.com/races-places/a74629773/fun-half-marathons-to-run/",
    "date": "2026-12-07",
    "published": "2026-12-07T14:24:02.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Houston, We Have a Marathoner: NASA Astronaut Runs 26.2 Miles in Space in Under 4 Hours",
+   "url": "https://www.runnersworld.com/news/a74632115/houston-we-have-a-marathoner-nasa-astronaut-runs-262-miles-in-space-in-under-4-hours/",
+   "date": "2026-12-07",
+   "published": "2026-12-07T20:16:11.000Z",
    "source": "Runner's World"
   },
   {
@@ -114,13 +121,6 @@
    "url": "https://www.runnersworld.com/news/a74579650/25-year-old-philadelphia-marathon-runner-dies-after-suspected-rhabdomyolysis-complications/",
    "date": "2026-12-01",
    "published": "2026-12-01T20:14:44.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Score Gear of the Year Winner Adidas Adizero Evo SL on Sale for Cyber Monday, Plus Tons More Shoe Deals",
-   "url": "https://www.runnersworld.com/gear/g70222395/best-running-shoe-deals-2026/",
-   "date": "2026-11-30",
-   "published": "2026-11-30T15:31:00.000Z",
    "source": "Runner's World"
   },
   {
