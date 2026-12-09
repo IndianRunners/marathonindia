@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -618,12 +618,13 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K"
+   "50K",
+   "Ultra"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -701,7 +702,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -1423,7 +1424,7 @@
   ],
   "url": "https://indiarunning.com/event/times_internet_half_marathon__bengaluru_39648",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Times Internet Limited).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -2751,7 +2752,7 @@
   ],
   "url": "https://indiarunning.com/event/honour_run_jaipur_2026_15723",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Jaipur Veterans Honour Run).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -11201,7 +11202,76 @@
   ],
   "url": "https://indiarunning.com/event/run_for_a_circular_future_lakshya_environment_run_2027_33496",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Lakshya Ngo).",
+  "note": "Listed on indiarunning.com (organiser: Lakshya – A Society for Social and Environmental Development ).",
+  "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-ultra5k__munroe_edition_36672",
+  "name": "Ultra5k - Munroe Edition",
+  "city": "Munroe Island",
+  "state": "",
+  "zone": "",
+  "dateText": "13 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "50K"
+  ],
+  "url": "https://indiarunning.com/event/ultra5k__munroe_edition_36672",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: GOAT Adventure Pvt Ltd).",
+  "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-mumbai_ultra_walkathon_30_54809",
+  "name": "Mumbai Ultra Walkathon 3.0",
+  "city": "Sainath Nagar",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "13 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "10K",
+   "20K"
+  ],
+  "url": "https://indiarunning.com/event/mumbai_ultra_walkathon_30_54809",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: K.A.Sports and Events).",
+  "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-gurugram_heroes_half_marathon_26187",
+  "name": "GURUGRAM HEROES HALF MARATHON",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "zone": "North",
+  "dateText": "6 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "2K",
+   "5K",
+   "10K",
+   "21.1K"
+  ],
+  "url": "https://indiarunning.com/event/gurugram_heroes_half_marathon_26187",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: NOBLE FOUNDATION TRUST).",
   "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [

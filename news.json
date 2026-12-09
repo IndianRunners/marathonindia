@@ -1,7 +1,14 @@
 {
- "fetchedAt": "2026-12-09T00:49:29.278Z",
+ "fetchedAt": "2026-12-09T21:13:02.931Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
+  {
+   "title": "Kai Cenat Marvel movies marathon livestream - Timings, complete movie list & more",
+   "url": "https://khelnow.com/sports-entertainment/kai-cenat-marvel-movie-marathon-202612",
+   "date": "2026-12-09",
+   "published": "2026-12-09T05:57:48.000Z",
+   "source": "Khel Now"
+  },
   {
    "title": "ASICS Leads, PUMA Wins the Front: Running Shoes at Bengaluru Marathon 2026",
    "url": "https://www.geeksonfeet.com/posts/bengaluru-marathon-2026-shoes/",
@@ -25,6 +32,13 @@
   }
  ],
  "global": [
+  {
+   "title": "He Trains Alone on a Treadmill. Now, He’s the Fastest American Marathoner Ever—But Not Officially",
+   "url": "https://www.runnersworld.com/news/a74642462/yaseen-abdalla-marathon-record-valencia/",
+   "date": "2026-12-09",
+   "published": "2026-12-09T20:06:13.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "2027 Chicago Marathon Applications Skyrocket to a Record-Breaking 350,000",
    "url": "https://www.runnersworld.com/news/a74639686/chicago-marathon-applications-record-2027/",
@@ -100,13 +114,6 @@
    "url": "https://www.runnersworld.com/training/a74580666/how-to-prepare-for-half-marathon-training/",
    "date": "2026-12-04",
    "published": "2026-12-04T17:43:05.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "This Major City Will Trim Down Its 2027 Marathon Calendar By 40% After a Surge in Resident Complaints",
-   "url": "https://www.runnersworld.com/news/a74603250/seoul-downtown-marathon-restrictions/",
-   "date": "2026-12-03",
-   "published": "2026-12-03T21:25:44.000Z",
    "source": "Runner's World"
   },
   {
