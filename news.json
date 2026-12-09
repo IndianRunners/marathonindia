@@ -1,13 +1,13 @@
 {
- "fetchedAt": "2026-12-08T07:46:20.935Z",
+ "fetchedAt": "2026-12-09T00:49:29.278Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
-   "title": "How can you qualify for Hyrox, UTMB and Ironman 70.3 world c'ships?",
-   "url": "https://thebridge.in/others/how-qualify-hyrox-utmb-ironman-world-cships-58621",
-   "date": "2026-12-07",
-   "published": "2026-12-07T14:27:30.000Z",
-   "source": "The Bridge"
+   "title": "ASICS Leads, PUMA Wins the Front: Running Shoes at Bengaluru Marathon 2026",
+   "url": "https://www.geeksonfeet.com/posts/bengaluru-marathon-2026-shoes/",
+   "date": "2026-12-08",
+   "published": "2026-12-08T00:00:00.000Z",
+   "source": "Geeks on Feet"
   },
   {
    "title": "World Triathlon and HYROX Join Forces in Landmark Partnership to Globalise Hybrid Racing",
@@ -26,7 +26,35 @@
  ],
  "global": [
   {
-   "title": "15 Fun Half Marathons to Run in 2026",
+   "title": "2027 Chicago Marathon Applications Skyrocket to a Record-Breaking 350,000",
+   "url": "https://www.runnersworld.com/news/a74639686/chicago-marathon-applications-record-2027/",
+   "date": "2026-12-08",
+   "published": "2026-12-08T15:00:18.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "He Spent $40,000 on 6 Marathons—and Would Do It Again",
+   "url": "https://www.runnersworld.com/runners-stories/a74641073/world-marathon-majors-cost-expenses/",
+   "date": "2026-12-08",
+   "published": "2026-12-08T19:44:04.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "This Coach’s Off-Season Long-Run Strategy Makes Your Next Marathon Build Easier",
+   "url": "https://www.runnersworld.com/training/a74614139/marathon-endurance-offseason-training/",
+   "date": "2026-12-08",
+   "published": "2026-12-08T20:39:04.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "After Recovering from Knee Surgery, 78-Year-Old Jeannie Rice Runs Her 139th Marathon in 3:41",
+   "url": "https://www.runnersworld.com/news/a74640653/jeannie-rice-cim-2026/",
+   "date": "2026-12-08",
+   "published": "2026-12-08T21:42:48.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "15 Fun Half Marathons to Run in 2027",
    "url": "https://www.runnersworld.com/races-places/a74629773/fun-half-marathons-to-run/",
    "date": "2026-12-07",
    "published": "2026-12-07T14:24:02.000Z",
@@ -68,20 +96,6 @@
    "source": "Runner's World"
   },
   {
-   "title": "Cheptegei lands first marathon win in Shanghai",
-   "url": "https://athleticsweekly.com/news/cheptegei-lands-first-marathon-win-in-shanghai-1040014317/",
-   "date": "2026-12-06",
-   "published": "2026-12-06T08:31:18.000Z",
-   "source": "Athletics Weekly"
-  },
-  {
-   "title": "Agnes Jebet Ngetich stars on marathon debut in Valencia",
-   "url": "https://athleticsweekly.com/news/agnes-jebet-ngetich-stars-on-her-marathon-debut-in-valencia-1040014320/",
-   "date": "2026-12-06",
-   "published": "2026-12-06T11:10:52.000Z",
-   "source": "Athletics Weekly"
-  },
-  {
    "title": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier",
    "url": "https://www.runnersworld.com/training/a74580666/how-to-prepare-for-half-marathon-training/",
    "date": "2026-12-04",
@@ -89,38 +103,10 @@
    "source": "Runner's World"
   },
   {
-   "title": "The 10 Best Trail Running Shoes for Trails, Gravel, and More",
-   "url": "https://www.runnersworld.com/gear/a22115120/best-trail-running-shoes/",
-   "date": "2026-12-03",
-   "published": "2026-12-03T19:24:19.000Z",
-   "source": "Runner's World"
-  },
-  {
    "title": "This Major City Will Trim Down Its 2027 Marathon Calendar By 40% After a Surge in Resident Complaints",
    "url": "https://www.runnersworld.com/news/a74603250/seoul-downtown-marathon-restrictions/",
    "date": "2026-12-03",
    "published": "2026-12-03T21:25:44.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Is Mileage the Biggest Predictor of Marathon Performance Success? Here’s What Experts Want You to Know",
-   "url": "https://www.runnersworld.com/training/a74568473/biggest-predictor-of-marathon-finish-time/",
-   "date": "2026-12-02",
-   "published": "2026-12-02T17:25:17.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "The Best Spring Marathons to Run in 2027",
-   "url": "https://www.runnersworld.com/races-places/a69286882/spring-marathons/",
-   "date": "2026-12-02",
-   "published": "2026-12-02T17:59:00.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "25-Year-Old Philadelphia Marathon Runner Dies After Suspected Rhabdomyolysis Complications",
-   "url": "https://www.runnersworld.com/news/a74579650/25-year-old-philadelphia-marathon-runner-dies-after-suspected-rhabdomyolysis-complications/",
-   "date": "2026-12-01",
-   "published": "2026-12-01T20:14:44.000Z",
    "source": "Runner's World"
   },
   {

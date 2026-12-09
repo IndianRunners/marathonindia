@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 8 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 9 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -618,13 +618,12 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K",
-   "Ultra"
+   "50K"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -702,7 +701,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -11116,6 +11115,94 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: ASICS India Private Limited).",
   "lastChecked": "Checked 8 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-caffein_dash_5k_fun_run_34107",
+  "name": "Caffein Dash 5k Fun Run",
+  "city": "Left Bhusari Colony",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "20 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/caffein_dash_5k_fun_run_34107",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: SKY SPORTS LLP).",
+  "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-bgre_powai_run_2027_44682",
+  "name": "BGRE Powai Run 2027",
+  "city": "Powai",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "4K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/bgre_powai_run_2027_44682",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Rotary Club Of Mumbai Lakers).",
+  "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-alwar_tiger_marathon_2027_28248",
+  "name": "Alwar Tiger Marathon 2027",
+  "city": "Alwar",
+  "state": "Rajasthan",
+  "zone": "North",
+  "dateText": "6 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://indiarunning.com/event/alwar_tiger_marathon_2027_28248",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Aarey 10K Run).",
+  "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-run_for_a_circular_future_lakshya_environment_run_2027_33496",
+  "name": "RUN FOR A CIRCULAR FUTURE Lakshya Environment Run 2027",
+  "city": "Sector 13",
+  "state": "Delhi",
+  "zone": "North",
+  "dateText": "21 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/run_for_a_circular_future_lakshya_environment_run_2027_33496",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Lakshya Ngo).",
+  "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
