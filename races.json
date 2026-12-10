@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 9 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 10 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -702,7 +702,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -2607,7 +2607,7 @@
   ],
   "url": "https://indiarunning.com/event/run_maharashtra__kohlapur_59480",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: TE SPORTS).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -11273,6 +11273,53 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: NOBLE FOUNDATION TRUST).",
   "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-sahaspur_dehradun_10k_run_2026_33961",
+  "name": "Sahaspur Dehradun 10K Run 2026",
+  "city": "Nanda Ki Chowki",
+  "state": "Uttarakhand",
+  "zone": "North",
+  "dateText": "20 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "2K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/sahaspur_dehradun_10k_run_2026_33961",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Thrill Zone).",
+  "lastChecked": "Checked 10 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-aamra_prabashi_unity_run_28916",
+  "name": "Aamra Prabashi Unity Run",
+  "city": "Hiranandani Estate",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "31 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "1K",
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/aamra_prabashi_unity_run_28916",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Aamra Prabashi Thane).",
+  "lastChecked": "Checked 10 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"

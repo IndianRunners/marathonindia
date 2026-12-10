@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T21:13:02.931Z",
+ "fetchedAt": "2026-12-10T10:28:56.960Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -15,20 +15,6 @@
    "date": "2026-12-08",
    "published": "2026-12-08T00:00:00.000Z",
    "source": "Geeks on Feet"
-  },
-  {
-   "title": "World Triathlon and HYROX Join Forces in Landmark Partnership to Globalise Hybrid Racing",
-   "url": "https://www.triathlonindia.com/latest/news/world-triathlon-and-hyrox-join-forces-in-landmark-partnership-to-globalise-hybri",
-   "date": "2026-12-03",
-   "published": "2026-12-03T00:56:11.303Z",
-   "source": "Indian Triathlon Federation"
-  },
-  {
-   "title": "India Shine at 2026 Asia Triathlon Sprint Championships in Aqaba",
-   "url": "https://www.triathlonindia.com/latest/news/india-shine-at-2026-asia-triathlon-sprint-championships-in-aqaba",
-   "date": "2026-12-03",
-   "published": "2026-12-03T01:06:09.182Z",
-   "source": "Indian Triathlon Federation"
   }
  ],
  "global": [
@@ -37,6 +23,13 @@
    "url": "https://www.runnersworld.com/news/a74642462/yaseen-abdalla-marathon-record-valencia/",
    "date": "2026-12-09",
    "published": "2026-12-09T20:06:13.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Everything You Need to Know About Going From a Half to a Full Marathon",
+   "url": "https://www.runnersworld.com/training/a74656108/half-to-full-marathon-training/",
+   "date": "2026-12-09",
+   "published": "2026-12-09T21:15:52.000Z",
    "source": "Runner's World"
   },
   {
@@ -107,13 +100,6 @@
    "url": "https://www.runnersworld.com/news/a74624005/2026-cim-olympic-trials-qualifiers/",
    "date": "2026-12-06",
    "published": "2026-12-06T23:38:57.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier",
-   "url": "https://www.runnersworld.com/training/a74580666/how-to-prepare-for-half-marathon-training/",
-   "date": "2026-12-04",
-   "published": "2026-12-04T17:43:05.000Z",
    "source": "Runner's World"
   },
   {
