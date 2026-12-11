@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 10 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 11 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -702,7 +702,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -9813,11 +9813,12 @@
   "scope": "india",
   "distances": [
    "5K",
-   "10K"
+   "10K",
+   "21K"
   ],
   "url": "https://indiarunning.com/event/kisna_diamond_marathon_2027__run_for_swachh_bharat_23678",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Global Events ).",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
   "lastChecked": "Checked 2 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -11320,6 +11321,130 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Aamra Prabashi Thane).",
   "lastChecked": "Checked 10 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "end-batclub-december-run",
+  "name": "BATCLUB December Run",
+  "city": "Chennai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/batclub/events/2d34d767-c1dc-4828-89ab-ecf3ae81c099",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 11 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-saturday-long-run-with-bagel-brigade",
+  "name": "Saturday Long Run with Bagel Brigade",
+  "city": "Hyderabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/365runclub/events/ced3e3db-ba7f-452f-a93c-0ee6b67f383d",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 11 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-cloka-run-club-week-96",
+  "name": "Cloka Run Club Week 96",
+  "city": "Chennai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/cloka-club/events/e817f069-5891-4146-965f-cb9720d3bef7",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 11 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-run-your-pace",
+  "name": "Run Your Pace",
+  "city": "Chennai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/xcetra-club/events/c0a8b4d5-af96-4231-afe2-d9291965985e",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 11 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-saturday-long-run-20k",
+  "name": "Saturday Long Run 20K",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "12 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/theavgrunclub/events/16e6af13-e3d8-4e3b-86c2-72c96e04efd4",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 11 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-delhi_heroes_half_marathon_80387",
+  "name": "DELHI HEROES HALF MARATHON",
+  "city": "Dwarka",
+  "state": "Delhi",
+  "zone": "North",
+  "dateText": "18 Apr 2027",
+  "month": "2027-04",
+  "scope": "india",
+  "distances": [
+   "2K",
+   "5K",
+   "10K",
+   "21.1K"
+  ],
+  "url": "https://indiarunning.com/event/delhi_heroes_half_marathon_80387",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: NOBLE FOUNDATION TRUST).",
+  "lastChecked": "Checked 11 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"

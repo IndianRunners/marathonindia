@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-10T10:28:37.962Z",
- "races": 519,
- "upcoming": 233,
+ "fetchedAt": "2026-12-11T07:11:06.145Z",
+ "races": 525,
+ "upcoming": 237,
  "sources": [
   "punerunners.com/races",
   "aims-worldrunning.org India directory",
@@ -16,6 +16,6 @@
   "endorfin.run running-events",
   "official multisport event sites (IRONMAN, Zuuperman, Bergman, DuYoska, Pune Grand Tour)"
  ],
- "runUrl": "https://github.com/IndianRunners/marathonindia/actions/runs/48525183703",
+ "runUrl": "https://github.com/IndianRunners/marathonindia/actions/runs/48734062545",
  "connectorErrors": []
 }
