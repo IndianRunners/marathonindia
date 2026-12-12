@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T07:11:25.135Z",
+ "fetchedAt": "2026-12-12T07:07:35.322Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -15,9 +15,37 @@
    "date": "2026-12-08",
    "published": "2026-12-08T00:00:00.000Z",
    "source": "Geeks on Feet"
+  },
+  {
+   "title": "How can you qualify for Hyrox, UTMB and Ironman 70.3 world c'ships?",
+   "url": "https://thebridge.in/others/how-qualify-hyrox-utmb-ironman-world-cships-58621",
+   "date": "2026-12-07",
+   "published": "2026-12-07T14:27:30.000Z",
+   "source": "The Bridge"
   }
  ],
  "global": [
+  {
+   "title": "Can Backward Running Actually Make You a Better Runner?",
+   "url": "https://www.runnersworld.com/training/a74676840/amazing-runners-world-show-episode-144/",
+   "date": "2026-12-11",
+   "published": "2026-12-11T16:35:59.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "‘I Shouldn’t Be Here’: This Ultrarunner Didn’t Know His Marathon Pace and Signed Up for CIM on a Whim—Then Ran 2:09",
+   "url": "https://www.runnersworld.com/news/a74666100/david-sinclair-trail-running-cim/",
+   "date": "2026-12-11",
+   "published": "2026-12-11T18:06:18.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "‘It Doesn’t Hurt to Be Kind’: Two Runners Carried a Third Across a Marathon Finish Line—and Helped Him Qualify for Boston",
+   "url": "https://www.runnersworld.com/news/a74663711/marathon-finish-line-help-cim/",
+   "date": "2026-12-11",
+   "published": "2026-12-11T19:50:13.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "He Trains Alone on a Treadmill. Now, He’s the Fastest American Marathoner Ever—But Not Officially",
    "url": "https://www.runnersworld.com/news/a74642462/yaseen-abdalla-marathon-record-valencia/",
@@ -72,27 +100,6 @@
    "url": "https://www.runnersworld.com/news/a74632115/houston-we-have-a-marathoner-nasa-astronaut-runs-262-miles-in-space-in-under-4-hours/",
    "date": "2026-12-07",
    "published": "2026-12-07T20:16:11.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "These Are the World’s Fastest Marathoners",
-   "url": "https://www.runnersworld.com/races-places/a20823734/these-are-the-worlds-fastest-marathoners-and-marathon-courses/",
-   "date": "2026-12-06",
-   "published": "2026-12-06T11:13:16.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Here Are the Results from the 2026 Valencia Marathon",
-   "url": "https://www.runnersworld.com/news/a74621270/2026-valencia-marathon-results/",
-   "date": "2026-12-06",
-   "published": "2026-12-06T12:34:15.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Here Are the Results From the 2026 California International Marathon",
-   "url": "https://www.runnersworld.com/news/a74623078/2026-results-california-international-marathon-cim/",
-   "date": "2026-12-06",
-   "published": "2026-12-06T17:26:41.000Z",
    "source": "Runner's World"
   },
   {

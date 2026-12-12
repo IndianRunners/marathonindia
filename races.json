@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 11 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 12 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -469,12 +469,16 @@
   "url": "https://www.tataultra.com/race.html",
   "certification": "WA's March 2026 measured-course list names Tata 50KM Ultra through 2027; this does not extend to the 35K category. Confirm the edition's route.",
   "lastChecked": "Last checked 28 Oct 2026",
-  "note": "10th edition. Categories: Tata Ultra 50K and Tata Challenge Run 35K. The 35K is not an ultra distance. Distance list differs between manual entry and punerunners - verify.",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "certTag": "WA course cert: 50K to 2027 only, not 35K",
   "zone": "West",
-  "ctaLabel": "Official race site"
+  "ctaLabel": "Official race site",
+  "sources": [
+   "punerunners.com/races",
+   "geeksonfeet.com/races"
+  ]
  },
  {
   "id": "deccan-ultra",
@@ -702,7 +706,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -789,14 +793,24 @@
   "state": "Gujarat",
   "zone": "West",
   "dateText": "Next confirmed: Sun 21 February 2027",
-  "month": "",
+  "month": "2027-02",
   "scope": "india",
-  "distances": [],
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "Full"
+  ],
   "url": "//kdamdavadmarathon.com",
   "certification": "AIMS member",
-  "note": "AIMS member directory listing; distances, fees and requirements not yet checked.",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
   "lastChecked": "Checked 11 Nov 2026 against the AIMS member directory",
-  "source": "aims-worldrunning.org/directory.html"
+  "source": "aims-worldrunning.org/directory.html",
+  "ctaLabel": "Official race site",
+  "sources": [
+   "aims-worldrunning.org/directory.html",
+   "geeksonfeet.com/races"
+  ]
  },
  {
   "id": "tata-consultancy-services-world-10k-bengaluru",
@@ -878,15 +892,27 @@
   "city": "Dehradun",
   "state": "Uttarakhand",
   "zone": "North",
-  "dateText": "Date to be confirmed",
-  "month": "",
+  "dateText": "3 Oct 2027",
+  "month": "2027-10",
   "scope": "india",
-  "distances": [],
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "Full",
+   "51K",
+   "2K"
+  ],
   "url": "//sarmangdehradunmarathon.sarmang.com",
   "certification": "AIMS member",
-  "note": "AIMS member directory listing; distances, fees and requirements not yet checked.",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
   "lastChecked": "Checked 11 Nov 2026 against the AIMS member directory",
-  "source": "aims-worldrunning.org/directory.html"
+  "source": "aims-worldrunning.org/directory.html",
+  "ctaLabel": "Official race site",
+  "sources": [
+   "aims-worldrunning.org/directory.html",
+   "geeksonfeet.com/races"
+  ]
  },
  {
   "id": "jbg-durgapur-marathon",
@@ -895,14 +921,24 @@
   "state": "West Bengal",
   "zone": "East",
   "dateText": "Next confirmed: Sun 10 January 2027",
-  "month": "",
+  "month": "2027-01",
   "scope": "india",
-  "distances": [],
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "2K"
+  ],
   "url": "//www.jbgdurgapurmarathon.com",
   "certification": "AIMS member",
-  "note": "AIMS member directory listing; distances, fees and requirements not yet checked.",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
   "lastChecked": "Checked 11 Nov 2026 against the AIMS member directory",
-  "source": "aims-worldrunning.org/directory.html"
+  "source": "aims-worldrunning.org/directory.html",
+  "ctaLabel": "Official race site",
+  "sources": [
+   "aims-worldrunning.org/directory.html",
+   "geeksonfeet.com/races"
+  ]
  },
  {
   "id": "jbg-kolkata-marathon",
@@ -2678,7 +2714,7 @@
   ],
   "url": "https://indiarunning.com/event/kamothe_half_marathon_2026_63657",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: CHHABA FOUNDATION TRUST).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -2703,7 +2739,7 @@
   ],
   "url": "https://indiarunning.com/event/dwarka_legends_half_marathon_71360",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: NOBLE FOUNDATION TRUST).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -3577,12 +3613,14 @@
   ],
   "url": "https://indiarunning.com/event/bsf_run_road_to_heaven_30531",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Krish Sports and Fitness LLP).",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
-  ]
+   "indiarunning.com",
+   "geeksonfeet.com/races"
+  ],
+  "ctaLabel": "Official race site"
  },
  {
   "id": "ir-run_for_a_cause_kharghar_marathon_2027_50977",
@@ -9818,7 +9856,7 @@
   ],
   "url": "https://indiarunning.com/event/kisna_diamond_marathon_2027__run_for_swachh_bharat_23678",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 2 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -11448,6 +11486,457 @@
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
+  ]
+ },
+ {
+  "id": "end-new-delhi-marathon-training-run-2",
+  "name": "New Delhi Marathon - Training Run 2",
+  "city": "Delhi/NCR",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "13 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/NDM27OPTR2",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 12 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-kisna_diamond_marathon_2027__run_for_swachh_bharat_31896",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -MUMBAI",
+  "city": "Bharat Diamond Bourse",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "21K"
+  ],
+  "url": "https://indiarunning.com/event/kisna_diamond_marathon_2027__run_for_swachh_bharat_31896",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 12 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-wesnessrun2zumbabengaluru-31794",
+  "name": "Wesness Run2zumba Bengaluru",
+  "city": "Sivanchetti Gardens",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "20 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "2K"
+  ],
+  "url": "https://indiarunning.com/event/wesnessrun2zumbabengaluru-31794",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "lastChecked": "Checked 12 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-yuva_run_41661",
+  "name": "Yuva Run",
+  "city": "Ramnagar",
+  "state": "Delhi",
+  "zone": "North",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/yuva_run_41661",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Yuva Events).",
+  "lastChecked": "Checked 12 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-mera_run_gurugram_12189",
+  "name": "NEWS18 - Mera Run Gurugram",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "zone": "North",
+  "dateText": "7 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "2K",
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/mera_run_gurugram_12189",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: CANNDID MEEDIA LOGIKKS PRIVATE LIMITED).",
+  "lastChecked": "Checked 12 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-ddrdwarkahalfmarathon2027-66354",
+  "name": "DDR DWARKA HALF MARATHON 2027",
+  "city": "Sector 10 Dwarka",
+  "state": "Delhi",
+  "zone": "North",
+  "dateText": "5 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "Half"
+  ],
+  "url": "https://indiarunning.com/event/ddrdwarkahalfmarathon2027-66354",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Delhi Dwarka Runners).",
+  "lastChecked": "Checked 12 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "gof-GF-1796977581542-FB04HC",
+  "name": "SBI Kochi Navy Half Marathon 2026",
+  "city": "Kochi",
+  "state": "Kerala",
+  "zone": "South",
+  "dateText": "13 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://www.kochinavymarathon.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796978963512-Z84EY5",
+  "name": "Navi Mumbai Mayor's Marathon 2026",
+  "city": "Navi Mumbai",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "32.186K"
+  ],
+  "url": "https://stridersevents.in/events/info?NaviMumbaiMayor%27sMarathon2026",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796977531700-QF736Z",
+  "name": "Tata Steel Kapilash Half Marathon 2027",
+  "city": "Kapilash",
+  "state": "Odisha",
+  "zone": "East",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://tatasteelruns.com",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796977424322-K9RQ0B",
+  "name": "Servo Haldia Marathon 2027",
+  "city": "Haldia",
+  "state": "West Bengal",
+  "zone": "East",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://www.haldiamarathon.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796976439995-53NM9W",
+  "name": "Raurkela Half Marathon 2027",
+  "city": "Rourkela",
+  "state": "Odisha",
+  "zone": "East",
+  "dateText": "24 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "2K"
+  ],
+  "url": "https://rourkelamarathon.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796976803546-EPX6IG",
+  "name": "SAIL Bokaro Marathon 2027",
+  "city": "Bokaro Steel City",
+  "state": "Jharkhand",
+  "zone": "East",
+  "dateText": "31 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "2K"
+  ],
+  "url": "https://bokaromarathon.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796976534553-L7BQCX",
+  "name": "Union Bank of India Thane Half Marathon 2027",
+  "city": "Thane",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "7 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "10K",
+   "Half",
+   "4K"
+  ],
+  "url": "https://stridersevents.in/events/info?UnionBankofIndiaThaneHalfMarathon2027",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796976534466-LS0FNC",
+  "name": "Ekal Run Season 4",
+  "city": "Surat",
+  "state": "Gujarat",
+  "zone": "West",
+  "dateText": "14 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "3K"
+  ],
+  "url": "https://ekalrun.in/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796976646515-6VBNLB",
+  "name": "Agra Taj Half Marathon 2027",
+  "city": "Agra",
+  "state": "Uttar Pradesh",
+  "zone": "North",
+  "dateText": "14 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://www.athm.in",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796977650012-3LK4AJ",
+  "name": "Manipal Marathon 2027",
+  "city": "Manipal",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "14 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "Full",
+   "3K"
+  ],
+  "url": "https://manipalmarathon.in/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796977477157-FQ2BW2",
+  "name": "Jammu Half Marathon 2027",
+  "city": "Jammu",
+  "state": "Jammu and Kashmir",
+  "zone": "North",
+  "dateText": "21 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://jammumarathon.jk.gov.in",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796976713293-946ZXB",
+  "name": "Bathinda Half Marathon 9.0",
+  "city": "Bathinda",
+  "state": "Punjab",
+  "zone": "North",
+  "dateText": "28 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "1K"
+  ],
+  "url": "https://bathindarunners.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1796977650129-B8Z7HU",
+  "name": "Mangalore Marathon 2027",
+  "city": "Mangalore",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "7 Nov 2027",
+  "month": "2027-11",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "Full",
+   "32K",
+   "2K"
+  ],
+  "url": "https://mangaloremarathon.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 12 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
   ]
  }
 ]
