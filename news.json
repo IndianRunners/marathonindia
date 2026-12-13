@@ -1,14 +1,7 @@
 {
- "fetchedAt": "2026-12-13T05:40:12.224Z",
+ "fetchedAt": "2026-12-13T21:48:35.155Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
-  {
-   "title": "'I think about getting smarter every day, not just faster': Sha’Carri Richardson",
-   "url": "https://timesofindia.indiatimes.com/sports/more-sports/athletics/i-think-about-getting-smarter-every-day-not-just-faster-shacarri-richardson/articleshow/136692832.cms",
-   "date": "2026-12-13",
-   "published": "2026-12-13T02:23:30.000Z",
-   "source": "Times of India Sports"
-  },
   {
    "title": "How to Plan Your Training for the New Delhi Marathon",
    "url": "https://www.geeksonfeet.com/posts/new-delhi-marathon-training-guide/",
@@ -108,27 +101,6 @@
    "date": "2026-12-06",
    "published": "2026-12-06T23:38:57.000Z",
    "source": "Runner's World"
-  },
-  {
-   "title": "World Mountain and Trail Running Championships 2023 awarded to Innsbruck and Stubai",
-   "url": "https://worldathletics.org/news/news/world-mountain-and-trail-running-championship",
-   "date": "2022-05-06",
-   "published": "2022-05-06T22:12:00.000Z",
-   "source": "World Athletics"
-  },
-  {
-   "title": "Abraham – from refugee to Olympic rings",
-   "url": "https://worldathletics.org/news/feature/tadesse-abraham-world-refugee-day",
-   "date": "2021-06-18",
-   "published": "2021-06-18T10:01:00.000Z",
-   "source": "World Athletics"
-  },
-  {
-   "title": "Rionoripo and Kipruto victorious in Prague",
-   "url": "https://worldathletics.org/news/report/battle-teams-prague-2021-rionoripo-kipruto",
-   "date": "2021-05-30",
-   "published": "2021-05-30T11:01:00.000Z",
-   "source": "World Athletics"
   }
  ]
 }
