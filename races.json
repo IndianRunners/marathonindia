@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -72,7 +72,7 @@
   "url": "https://bajajpunemarathon.com/",
   "certification": "WA course cert: half, 10K and 5K to 2027 (full not listed; route tbc) · AIMS member",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "West",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 13 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 14 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -249,13 +249,12 @@
    "Full",
    "Half",
    "10K",
-   "5K",
-   "3K"
+   "5K"
   ],
   "url": "https://vvmm.in/",
   "certification": "WA course cert per the WA list of 16 March 2026: marathon and half to 2026, 5K to 2027 (half separation over 50%; route tbc)",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "certTag": "WA course cert: full/half to 2026, 5K to 2027",
@@ -622,12 +621,13 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K"
+   "50K",
+   "Ultra"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -705,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -1042,14 +1042,24 @@
   "state": "West Bengal",
   "zone": "East",
   "dateText": "Next confirmed: Sun 21 February 2027",
-  "month": "",
+  "month": "2027-02",
   "scope": "india",
-  "distances": [],
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "Full"
+  ],
   "url": "https://iemuemkolkatamarathon.org/",
   "certification": "AIMS member",
-  "note": "AIMS member directory listing; distances, fees and requirements not yet checked.",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
   "lastChecked": "Checked 11 Nov 2026 against the AIMS member directory",
-  "source": "aims-worldrunning.org/directory.html"
+  "source": "aims-worldrunning.org/directory.html",
+  "ctaLabel": "Official race site",
+  "sources": [
+   "aims-worldrunning.org/directory.html",
+   "geeksonfeet.com/races"
+  ]
  },
  {
   "id": "ladakh-marathon-ultra",
@@ -4832,14 +4842,16 @@
  {
   "id": "hellrace-white-sand-ultra",
   "name": "White Sand Ultra",
-  "city": "",
+  "city": "Dholavira",
   "state": "Gujarat",
   "zone": "West",
   "dateText": "27-28 Mar 2027",
   "month": "2027-03",
   "scope": "india ultra",
   "distances": [
-   "Ultra"
+   "Ultra",
+   "50K",
+   "100K"
   ],
   "url": "https://thehellrace.com/the-hell-race/white-sand-ultra/",
   "certification": "",
@@ -4847,8 +4859,10 @@
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
-   "thehellrace.com"
-  ]
+   "thehellrace.com",
+   "geeksonfeet.com/races"
+  ],
+  "ctaLabel": "Official race site"
  },
  {
   "id": "hellrace-the-buddha-trails",
@@ -4937,14 +4951,17 @@
  {
   "id": "hellrace-the-border",
   "name": "The Border",
-  "city": "",
+  "city": "Jaisalmer",
   "state": "Rajasthan",
   "zone": "North",
   "dateText": "17-18 Dec 2026",
   "month": "2026-12",
   "scope": "india ultra",
   "distances": [
-   "Ultra"
+   "Ultra",
+   "50K",
+   "100K",
+   "160.93K"
   ],
   "url": "https://thehellrace.com/the-border/",
   "certification": "",
@@ -4952,8 +4969,10 @@
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
-   "thehellrace.com"
-  ]
+   "thehellrace.com",
+   "geeksonfeet.com/races"
+  ],
+  "ctaLabel": "Official race site"
  },
  {
   "id": "ladakh-khardung-la-challenge",
@@ -11099,7 +11118,8 @@
   "distances": [
    "2.5K",
    "5K",
-   "7K"
+   "7K",
+   "10K"
   ],
   "url": "https://indiarunning.com/event/cubbonparkrunwithpacex-33847",
   "certification": "",
@@ -12606,6 +12626,54 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "gof-GF-1797193875158-F9LP6D",
+  "name": "The Fort Ultra",
+  "city": "Udaipur",
+  "state": "Rajasthan",
+  "zone": "North",
+  "dateText": "6 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "50K",
+   "100K",
+   "160.93K"
+  ],
+  "url": "https://www.marustormsquad.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 14 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1797193875314-WSR251",
+  "name": "The Ultra Beast 2027",
+  "city": "Pokhran",
+  "state": "Rajasthan",
+  "zone": "North",
+  "dateText": "9 Apr 2027",
+  "month": "2027-04",
+  "scope": "india",
+  "distances": [
+   "25K",
+   "75K",
+   "160K"
+  ],
+  "url": "https://globeracers.run/races/ultra-beast",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 14 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
   ]
  }
 ]
