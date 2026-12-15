@@ -53,14 +53,14 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
   "name": "Bajaj Pune Marathon",
   "city": "Pune",
   "state": "Maharashtra",
-  "dateText": "13 Dec 2026",
+  "dateText": "13 Dec 2026 Past race",
   "month": "2026-12",
   "scope": "pune",
   "distances": [
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Official race site"
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -98,7 +98,7 @@
    "10K",
    "5K"
   ],
-  "url": "https://www.endorfin.run/running-events/ekal-run-pune-marathon-edition-4",
+  "url": "https://konfhub.com/ekal-run-pune-marathon-powered-by-mig-supported-by-mpf-edition-4",
   "certification": "WA's March 2026 list names Ekal full marathon, 10K and 10-mile courses through 2027. It does not establish certification for every category in this edition.",
   "lastChecked": "Last checked 28 Oct 2026",
   "note": "Timed: full marathon (42.2K as listed), half marathon (21.1K), 10K and 5K. The 3K fun run is not timed. At Shree Shiv Chhatrapati Sports Complex. Distance list differs between manual entry and punerunners - verify.",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 14 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 15 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -270,7 +270,7 @@
   "name": "SKF Goa River Marathon",
   "city": "Vasco da Gama",
   "state": "Goa",
-  "dateText": "13 Dec 2026",
+  "dateText": "13 Dec 2026 Past race",
   "month": "2026-12",
   "scope": "india",
   "distances": [
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Official race site"
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -557,7 +557,7 @@
   "name": "Mukteshwar Ultra",
   "city": "Mukteshwar",
   "state": "Uttarakhand",
-  "dateText": "11 Apr 2027",
+  "dateText": "2027 date not confirmed. Last edition 12 April 2026, per ITRA. Date to be announced",
   "month": "2027-04",
   "scope": "india ultra",
   "distances": [
@@ -705,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -12674,6 +12674,168 @@
   "source": "geeksonfeet.com/races",
   "sources": [
    "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "end-wednesday-evening-10k-run",
+  "name": "Wednesday Evening 10K Run",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "16 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/delhiruncollective/events/f3fe5458-ceb9-4dd6-a9cd-4f1421b653a2",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 15 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-run-of-champions",
+  "name": "Run of Champions",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "19 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/runofchampions/events/9cb38432-c757-4f7c-bf60-811d3b1ca522",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 15 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-aerial-pole-session",
+  "name": "Aerial Pole Session",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "19 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sistersinsweat-in/events/43b3477b-2f8b-46b3-8984-86e0e90e08f2",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 15 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-christmas-fit-fest-the-workout-party",
+  "name": "Christmas Fit Fest - The Workout Party",
+  "city": "Ghaziabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "19 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sogaruns/events/753f1e98-22a3-4487-bd06-b44e10547656",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 15 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-seniorcitizenwellnessprogramhyderabad20thdecember2026-36114",
+  "name": "Senior citizen wellness program - HYDERABAD- 19th December 2026",
+  "city": "Kondapur",
+  "state": "Telangana",
+  "zone": "South",
+  "dateText": "19 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/seniorcitizenwellnessprogramhyderabad20thdecember2026-36114",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "lastChecked": "Checked 15 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kickstart_challenge_2027_63154",
+  "name": "Kickstart challenge 2027",
+  "city": "Anywhere",
+  "state": "",
+  "zone": "",
+  "dateText": "31 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/kickstart_challenge_2027_63154",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Elevation junkies).",
+  "lastChecked": "Checked 15 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-run_for_medal_hanger_28469",
+  "name": "Run For Medal Hanger",
+  "city": "Anywhere",
+  "state": "",
+  "zone": "",
+  "dateText": "25 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/run_for_medal_hanger_28469",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Run For Medal).",
+  "lastChecked": "Checked 15 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kivoindia_half_marathon_4th_edition___run_for_cancer_free_india_25325",
+  "name": "KivoIndia Half Marathon 4th Edition - Run for Cancer free India",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "zone": "North",
+  "dateText": "9 May 2027",
+  "month": "2027-05",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "21.1K"
+  ],
+  "url": "https://indiarunning.com/event/kivoindia_half_marathon_4th_edition___run_for_cancer_free_india_25325",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: KivoIndia Events).",
+  "lastChecked": "Checked 15 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
   ]
  }
 ]
