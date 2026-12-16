@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -705,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -2824,7 +2824,7 @@
   ],
   "url": "https://indiarunning.com/event/asa_greenathon_2026_27988",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: LIVFIT SPORTS AND WELLNESS).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -11206,7 +11206,7 @@
   ],
   "url": "https://indiarunning.com/event/caffein_dash_5k_fun_run_34107",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: SKY SPORTS LLP).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -12878,6 +12878,98 @@
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-wonder_cement_jaipur_soldierathon_second_edition_31st_january_sunday_2027_23070",
+  "name": "Wonder Cement Jaipur Soldierathon Second Edition, 31st January, Sunday, 2027",
+  "city": "Gandiv Stadium, Hasanpura, 302006",
+  "state": "Rajasthan",
+  "zone": "North",
+  "dateText": "30 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "1K",
+   "5K",
+   "10K",
+   "21K"
+  ],
+  "url": "https://indiarunning.com/event/wonder_cement_jaipur_soldierathon_second_edition_31st_january_sunday_2027_23070",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitistan).",
+  "lastChecked": "Checked 16 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-racefor72027pune12thedition-41164",
+  "name": "Racefor7 2027 Pune 12th Edition",
+  "city": "Tathawade",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "28 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "3.5K",
+   "7K"
+  ],
+  "url": "https://indiarunning.com/event/racefor72027pune12thedition-41164",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Organization for Rare Diseases India).",
+  "lastChecked": "Checked 16 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-racefor72027chandigarh12thedition-41193",
+  "name": "Racefor7 2027 Chandigarh 12th Edition",
+  "city": "Sector 42",
+  "state": "Chandigarh",
+  "zone": "North",
+  "dateText": "28 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "3.5K",
+   "7K"
+  ],
+  "url": "https://indiarunning.com/event/racefor72027chandigarh12thedition-41193",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Organization for Rare Diseases India).",
+  "lastChecked": "Checked 16 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "gof-GF-1797418246616-DXN6HZ",
+  "name": "The SBI Green Marathon - Bengaluru",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "31 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://www.greenmarathon.in",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar; AIMS flag shown there.",
+  "lastChecked": "Checked 16 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
   ]
  }
 ]
