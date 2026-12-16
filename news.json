@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T11:33:37.566Z",
+ "fetchedAt": "2026-12-16T07:00:42.572Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -18,6 +18,20 @@
   }
  ],
  "global": [
+  {
+   "title": "How to Run a Sub-5-Hour Marathon, According to Coaches",
+   "url": "https://www.runnersworld.com/training/a74700132/sub-5-hour-marathon-training/",
+   "date": "2026-12-15",
+   "published": "2026-12-15T18:26:45.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Doctors Told Him He Would Never Walk Again. He Just Completed the Honolulu Marathon—in 25 Hours",
+   "url": "https://www.runnersworld.com/news/a74710801/honolulu-marathon-inspiring-finish/",
+   "date": "2026-12-15",
+   "published": "2026-12-15T18:49:18.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "She Collapsed Inches from the Finish—Then Crawled Across the Line to Qualify for the Olympic Trials",
    "url": "https://www.runnersworld.com/news/a74696632/jennifer-davis-marathon-olympic-trials/",
@@ -68,13 +82,6 @@
    "source": "Runner's World"
   },
   {
-   "title": "2027 Chicago Marathon Applications Skyrocket to a Record-Breaking 350,000",
-   "url": "https://www.runnersworld.com/news/a74639686/chicago-marathon-applications-record-2027/",
-   "date": "2026-12-08",
-   "published": "2026-12-08T15:00:18.000Z",
-   "source": "Runner's World"
-  },
-  {
    "title": "He Spent $40,000 on 6 Marathons—and Would Do It Again",
    "url": "https://www.runnersworld.com/runners-stories/a74641073/world-marathon-majors-cost-expenses/",
    "date": "2026-12-08",
@@ -93,13 +100,6 @@
    "url": "https://www.runnersworld.com/news/a74640653/jeannie-rice-cim-2026/",
    "date": "2026-12-08",
    "published": "2026-12-08T21:42:48.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Houston, We Have a Marathoner: NASA Astronaut Runs 26.2 Miles in Space in Under 4 Hours",
-   "url": "https://www.runnersworld.com/news/a74632115/houston-we-have-a-marathoner-nasa-astronaut-runs-262-miles-in-space-in-under-4-hours/",
-   "date": "2026-12-07",
-   "published": "2026-12-07T20:16:11.000Z",
    "source": "Runner's World"
   }
  ]

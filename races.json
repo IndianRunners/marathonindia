@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 15 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 16 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -705,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -3066,7 +3066,7 @@
   ],
   "url": "https://indiarunning.com/event/chiplun_half_marathon_2026_44091",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Sangharsh Krida Mandal).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -12833,6 +12833,48 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: KivoIndia Events).",
   "lastChecked": "Checked 15 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-beathlit_breakthrough_challenge_50132",
+  "name": "BeAthlit Breakthrough Challenge",
+  "city": "Anywhere",
+  "state": "",
+  "zone": "",
+  "dateText": "26 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/beathlit_breakthrough_challenge_50132",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Leanpitch Technologies Pvt Ltd).",
+  "lastChecked": "Checked 16 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-mumbai_10k_challenge_70964",
+  "name": "Mumbai 10k Challenge",
+  "city": "Laxmi Nagar",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "4 Jul 2027",
+  "month": "2027-07",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/mumbai_10k_challenge_70964",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: K.A.Sports and Events).",
+  "lastChecked": "Checked 16 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
