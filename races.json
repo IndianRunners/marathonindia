@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -705,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -1446,7 +1446,7 @@
   ],
   "url": "https://indiarunning.com/event/rotaryqueencityhalfmarathon2026-38601",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Sports Reconnect).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -12989,7 +12989,75 @@
   ],
   "url": "https://indiarunning.com/event/avadi_marathon_2027_78182",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: takkaru studio school of sports).",
+  "note": "Listed on indiarunning.com (organiser: Global Events ).",
+  "lastChecked": "Checked 17 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-trailathon__14th_edition_11704",
+  "name": "Trail-A-Thon - 14th Edition",
+  "city": "The Dome",
+  "state": "Haryana",
+  "zone": "North",
+  "dateText": "31 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "14K",
+   "18K",
+   "28K",
+   "56K"
+  ],
+  "url": "https://indiarunning.com/event/trailathon__14th_edition_11704",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "lastChecked": "Checked 17 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-5_k_run_for_a_cause_r_day_edition_2027_34477",
+  "name": "5 K 'Run for a Cause' R Day Edition 2027",
+  "city": "Banjara Residency",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "26 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/5_k_run_for_a_cause_r_day_edition_2027_34477",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: FTS Foundation).",
+  "lastChecked": "Checked 17 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-cathon_2027_3rd_edition_45303",
+  "name": "CA-THON 2027 3rd Edition",
+  "city": "कोलीवेरी व्हिलेज",
+  "state": "",
+  "zone": "",
+  "dateText": "14 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "2K",
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/cathon_2027_3rd_edition_45303",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: 4memories Event LLP).",
   "lastChecked": "Checked 17 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
