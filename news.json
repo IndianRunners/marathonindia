@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T13:17:24.631Z",
+ "fetchedAt": "2026-12-17T19:05:14.892Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -17,6 +17,13 @@
    "source": "Geeks on Feet"
   },
   {
+   "title": "Tata Steel World 25K Kolkata 2026 Route Preview",
+   "url": "https://www.geeksonfeet.com/posts/kolkata-tsk25k-route-preview-2026/",
+   "date": "2026-12-17",
+   "published": "2026-12-17T00:00:00.000Z",
+   "source": "Geeks on Feet"
+  },
+  {
    "title": "How to Plan Your Training for the New Delhi Marathon",
    "url": "https://www.geeksonfeet.com/posts/new-delhi-marathon-training-guide/",
    "date": "2026-12-11",
@@ -25,6 +32,13 @@
   }
  ],
  "global": [
+  {
+   "title": "‘This Is Not the Finish Line’: He Ran 292 Marathons Across South America Before a Crash Nearly Killed Him",
+   "url": "https://www.runnersworld.com/news/a74724170/mike-humphreys-south-america-run/",
+   "date": "2026-12-17",
+   "published": "2026-12-17T16:55:30.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "120 Runners Just Ran the First-Ever Marathon Inside an IKEA. Here’s What It Was Like",
    "url": "https://www.runnersworld.com/news/a74698428/ikea-marathon-report/",
@@ -100,13 +114,6 @@
    "url": "https://www.runnersworld.com/training/a74656108/half-to-full-marathon-training/",
    "date": "2026-12-09",
    "published": "2026-12-09T21:15:52.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "This Coach’s Off-Season Long-Run Strategy Makes Your Next Marathon Build Easier",
-   "url": "https://www.runnersworld.com/training/a74614139/marathon-endurance-offseason-training/",
-   "date": "2026-12-08",
-   "published": "2026-12-08T20:39:04.000Z",
    "source": "Runner's World"
   },
   {
