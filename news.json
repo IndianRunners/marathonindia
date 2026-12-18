@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T12:57:33.683Z",
+ "fetchedAt": "2026-12-18T18:59:24.083Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -25,6 +25,13 @@
   }
  ],
  "global": [
+  {
+   "title": "Run the 2027 United Airlines New York City Half Marathon With Runner’s World",
+   "url": "https://www.runnersworld.com/training/a74465234/2027-nyc-half-marathon-runners-world/",
+   "date": "2026-12-18",
+   "published": "2026-12-18T17:57:35.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "‘This Is Not the Finish Line’: He Ran 292 Marathons Across South America Before a Crash Nearly Killed Him",
    "url": "https://www.runnersworld.com/news/a74724170/mike-humphreys-south-america-run/",
@@ -107,13 +114,6 @@
    "url": "https://www.runnersworld.com/training/a74656108/half-to-full-marathon-training/",
    "date": "2026-12-09",
    "published": "2026-12-09T21:15:52.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "After Recovering from Knee Surgery, 78-Year-Old Jeannie Rice Runs Her 139th Marathon in 3:41",
-   "url": "https://www.runnersworld.com/news/a74640653/jeannie-rice-cim-2026/",
-   "date": "2026-12-08",
-   "published": "2026-12-08T21:42:48.000Z",
    "source": "Runner's World"
   }
  ]
