@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -705,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -11366,7 +11366,7 @@
   ],
   "url": "https://indiarunning.com/event/sahaspur_dehradun_10k_run_2026_33961",
   "certification": "",
-  "note": "Listed on Endorfin; details per the event page.",
+  "note": "Listed on indiarunning.com (organiser: Thrill Zone).",
   "lastChecked": "Checked 10 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -13366,6 +13366,28 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-bangalore_5k_challenge_23956",
+  "name": "BANGALORE 5K CHALLENGE",
+  "city": "Chikkajala",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/bangalore_5k_challenge_23956",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: 4AthletesChamps).",
+  "lastChecked": "Checked 18 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
   ]
  }
 ]
