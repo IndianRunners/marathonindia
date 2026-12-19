@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -705,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -13409,6 +13409,28 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Leanpitch Technologies Pvt Ltd).",
   "lastChecked": "Checked 18 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-ict_marathon_2027_42552",
+  "name": "ICT Marathon 2027",
+  "city": "Matunga East",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "14 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/ict_marathon_2027_42552",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: ICT Marathon 2027).",
+  "lastChecked": "Checked 19 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
