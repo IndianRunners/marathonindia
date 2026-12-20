@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -621,13 +621,12 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K",
-   "Ultra"
+   "50K"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -705,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -3042,7 +3041,7 @@
   ],
   "url": "https://indiarunning.com/event/christmaskidsmarathonmalad-48319",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Sukarma Events).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -3263,7 +3262,8 @@
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -4859,7 +4859,7 @@
   ],
   "url": "https://thehellrace.com/the-hell-race/white-sand-ultra/",
   "certification": "",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
@@ -4969,7 +4969,7 @@
   ],
   "url": "https://thehellrace.com/the-border/",
   "certification": "",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
@@ -13825,6 +13825,87 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-run-maharshtra-pune",
+  "name": "Run Maharshtra - Pune",
+  "city": "Pune",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "pune",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/run_maharshtra__pune_30788",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-bhimavaram-marathon",
+  "name": "Bhimavaram Marathon",
+  "city": "West Godavari",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/BM2027TEMP",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-ekal-run",
+  "name": "EKAL RUN",
+  "city": "Kolkata",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/ekal_run_52496",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-beti_samman_daud_42371",
+  "name": "Beti Samman Daud",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "zone": "West",
+  "dateText": "7 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/beti_samman_daud_42371",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Janapav Academy ).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
   ]
  }
 ]
