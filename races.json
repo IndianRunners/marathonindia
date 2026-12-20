@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -621,12 +621,13 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K"
+   "50K",
+   "Ultra"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -704,7 +705,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -4859,7 +4860,7 @@
   ],
   "url": "https://thehellrace.com/the-hell-race/white-sand-ultra/",
   "certification": "",
-  "note": "Listed on the Geeks on Feet race calendar.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
@@ -4969,7 +4970,7 @@
   ],
   "url": "https://thehellrace.com/the-border/",
   "certification": "",
-  "note": "Listed on the Geeks on Feet race calendar.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
@@ -12864,7 +12865,8 @@
   "lastChecked": "Checked 16 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -13810,7 +13812,7 @@
  {
   "id": "end-run-with-santa",
   "name": "Run With Santa",
-  "city": "Goa",
+  "city": "Haridwar",
   "state": "Goa",
   "zone": "West",
   "sport": "run",
@@ -13902,6 +13904,265 @@
   "url": "https://indiarunning.com/event/beti_samman_daud_42371",
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Janapav Academy ).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "end-santa-signature-run",
+  "name": "Santa Signature Run",
+  "city": "Chennai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "24 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/vamos-run-club/events/c4d64815-1d61-4322-9d33-31eb43bdd692",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-christmas-day-night-run",
+  "name": "Christmas Day Night Run",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "24 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/hydra-run-club/events/38a367ac-91d6-455a-abeb-e3b9c6bcf57d",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-5km-jingle-bells-run",
+  "name": "5KM Jingle Bells Run",
+  "city": "Ghaziabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/brewrun-club/events/f92f023f-22ba-47b3-aeb4-4fe1f376d7b1",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-xmas-run-rave",
+  "name": "Xmas Run & Rave",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/exodusmiles/events/132ecf32-5f89-442a-b04f-1d60f078d407",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-christmas-super-run-rave",
+  "name": "Christmas Super Run & Rave",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/5amsocialrunclub/events/63595800-9fdd-4dc6-8fff-fc14c3550b23",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 20 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatpune-34739",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -PUNE",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "pune",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatpune-34739",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatgwalior-34869",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -GWALIOR",
+  "city": "Gwalior",
+  "state": "Madhya Pradesh",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatgwalior-34869",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatindore-34938",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -INDORE",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatindore-34938",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatmadhyapradesh-35027",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -MADHYA PRADESH",
+  "city": "Madhya Pradesh",
+  "state": "Madhya Pradesh",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatmadhyapradesh-35027",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatpatna-34453",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -PATNA",
+  "city": "Patna",
+  "state": "Bihar",
+  "zone": "East",
+  "dateText": "16 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatpatna-34453",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatbhubanewar-34643",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -BHUBANEWAR",
+  "city": "Bhubaneswar",
+  "state": "Odisha",
+  "zone": "East",
+  "dateText": "16 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatbhubanewar-34643",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-larsen__toubro_coastal_half_marathon_mumbai_41313",
+  "name": "Larsen & Toubro Coastal Half Marathon Mumbai",
+  "city": "Coastal Road",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "21.1K"
+  ],
+  "url": "https://indiarunning.com/event/larsen__toubro_coastal_half_marathon_mumbai_41313",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
   "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
