@@ -1,14 +1,7 @@
 {
- "fetchedAt": "2026-12-21T01:19:26.882Z",
+ "fetchedAt": "2026-12-21T15:38:09.138Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
-  {
-   "title": "Tata Steel World 25K: Geay, Alemayehu clinch elite titles; Olympian Dhyani impresses among Indian women",
-   "url": "https://sportstar.thehindu.com/athletics/tata-steel-world-25k-kolkata-marathon-list-of-winners-indian-athletes-geay-alemayehu-gold-medal/article71837411.ece",
-   "date": "2026-12-20",
-   "published": "2026-12-20T06:32:44.000Z",
-   "source": "Sportstar (The Hindu)"
-  },
   {
    "title": "ITF Grassroot Coaching Program in Chennai",
    "url": "https://www.triathlonindia.com/latest/news/itf-grassroot-coaching-program-in-chennai",
@@ -33,6 +26,13 @@
  ],
  "global": [
   {
+   "title": "How to Strike a Balance Between Quantity and Quality of Your Mileage When Training for Long Distances",
+   "url": "https://www.runnersworld.com/training/a74746524/quantity-vs-quality-miles-race-training/",
+   "date": "2026-12-21",
+   "published": "2026-12-21T14:42:01.000Z",
+   "source": "Runner's World"
+  },
+  {
    "title": "Run the 2027 United Airlines New York City Half Marathon With Runner’s World",
    "url": "https://www.runnersworld.com/training/a74465234/2027-nyc-half-marathon-runners-world/",
    "date": "2026-12-18",
@@ -52,13 +52,6 @@
    "date": "2026-12-16",
    "published": "2026-12-16T16:44:47.000Z",
    "source": "Runner's World"
-  },
-  {
-   "title": "Doha Marathon by Ooredoo goes Platinum with Olympic places on the line",
-   "url": "https://athleticsweekly.com/news/doha-marathon-by-ooredoo-goes-platinum-with-olympic-places-on-the-line-1040014557/",
-   "date": "2026-12-16",
-   "published": "2026-12-16T17:25:28.000Z",
-   "source": "Athletics Weekly"
   },
   {
    "title": "How to Run a Sub-5-Hour Marathon, According to Coaches",
@@ -107,13 +100,6 @@
    "url": "https://www.runnersworld.com/news/a74663711/marathon-finish-line-help-cim/",
    "date": "2026-12-11",
    "published": "2026-12-11T19:50:13.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "He Trains Alone on a Treadmill. Now, He’s the Fastest American Marathoner Ever—But Not Officially",
-   "url": "https://www.runnersworld.com/news/a74642462/yaseen-abdalla-marathon-record-valencia/",
-   "date": "2026-12-09",
-   "published": "2026-12-09T20:06:13.000Z",
    "source": "Runner's World"
   },
   {

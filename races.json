@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -704,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -13057,8 +13057,8 @@
   "id": "ir-cathon_2027_3rd_edition_45303",
   "name": "CA-THON 2027 3rd Edition",
   "city": "कोलीवेरी व्हिलेज",
-  "state": "",
-  "zone": "",
+  "state": "Maharashtra",
+  "zone": "West",
   "dateText": "14 Feb 2027",
   "month": "2027-02",
   "scope": "india",
@@ -14167,6 +14167,76 @@
   "sources": [
    "indiarunning.com",
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-run_insync_30_35249",
+  "name": "Run InSync 3.0",
+  "city": "Pune University",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "13 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/run_insync_30_35249",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Adventures Beyond Barriers Foundation).",
+  "lastChecked": "Checked 21 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "gof-GF-1797798670456-XBRYVA",
+  "name": "Vagamon ULtrail 2027",
+  "city": "Vagamon",
+  "state": "Kerala",
+  "zone": "South",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "10K",
+   "30K"
+  ],
+  "url": "https://www.vagamonultrail.in/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 21 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1797798670529-A9TIYO",
+  "name": "Bengaluru Mountain Festival 2027",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "31 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://mfadventures.in",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 21 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
   ]
  }
 ]
