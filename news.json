@@ -1,7 +1,21 @@
 {
- "fetchedAt": "2026-12-22T14:12:44.516Z",
+ "fetchedAt": "2026-12-22T20:30:06.703Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
+  {
+   "title": "Start-line Crowding at India's Major Races",
+   "url": "https://www.geeksonfeet.com/posts/indian-races-2026-start-line-crowding/",
+   "date": "2026-12-22",
+   "published": "2026-12-22T00:00:00.000Z",
+   "source": "Geeks on Feet"
+  },
+  {
+   "title": "Kenya strengthens anti-doping measures; offenders could face large fines, upto three years in prison",
+   "url": "https://sportstar.thehindu.com/athletics/kenya-anti-doping-measures-new-rules-three-years-in-prison-large-fines-athletics-news/article71846537.ece",
+   "date": "2026-12-22",
+   "published": "2026-12-22T17:28:49.000Z",
+   "source": "Sportstar (The Hindu)"
+  },
   {
    "title": "ITF Grassroot Coaching Program in Chennai",
    "url": "https://www.triathlonindia.com/latest/news/itf-grassroot-coaching-program-in-chennai",
@@ -25,6 +39,20 @@
   }
  ],
  "global": [
+  {
+   "title": "The Best Winter Marathon Training Strategy to Help You Stay Consistent and Build Race-Day Confidence",
+   "url": "https://www.runnersworld.com/training/a74761446/winter-marathon-training-strategy/",
+   "date": "2026-12-22",
+   "published": "2026-12-22T16:57:03.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "The Runner’s World 2027 Half Marathon and Marathon Calendar",
+   "url": "https://www.runnersworld.com/races-places/a74182621/2027-race-calendar/",
+   "date": "2026-12-22",
+   "published": "2026-12-22T19:54:01.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "How to Strike a Balance Between Quantity and Quality of Your Mileage When Training for Long Distances",
    "url": "https://www.runnersworld.com/training/a74746524/quantity-vs-quality-miles-race-training/",
@@ -82,13 +110,6 @@
    "source": "Runner's World"
   },
   {
-   "title": "Can Backward Running Actually Make You a Better Runner?",
-   "url": "https://www.runnersworld.com/training/a74676840/amazing-runners-world-show-episode-144/",
-   "date": "2026-12-11",
-   "published": "2026-12-11T16:35:59.000Z",
-   "source": "Runner's World"
-  },
-  {
    "title": "‘I Shouldn’t Be Here’: This Ultrarunner Didn’t Know His Marathon Pace and Signed Up for CIM on a Whim—Then Ran 2:09",
    "url": "https://www.runnersworld.com/news/a74666100/david-sinclair-trail-running-cim/",
    "date": "2026-12-11",
@@ -100,13 +121,6 @@
    "url": "https://www.runnersworld.com/news/a74663711/marathon-finish-line-help-cim/",
    "date": "2026-12-11",
    "published": "2026-12-11T19:50:13.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Everything You Need to Know About Going From a Half to a Full Marathon",
-   "url": "https://www.runnersworld.com/training/a74656108/half-to-full-marathon-training/",
-   "date": "2026-12-09",
-   "published": "2026-12-09T21:15:52.000Z",
    "source": "Runner's World"
   }
  ]
