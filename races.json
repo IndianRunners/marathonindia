@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -704,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -6383,7 +6383,7 @@
   ],
   "url": "https://indiarunning.com/event/kranti_jyoti_womens_run_2027_59904",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: KrantiJyoti  Womens Run).",
+  "note": "Listed on indiarunning.com (organiser: SS Multi Sports & Events ).",
   "lastChecked": "Checked 14 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -13025,7 +13025,7 @@
   ],
   "url": "https://indiarunning.com/event/trailathon__14th_edition_11704",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "note": "Listed on indiarunning.com (organiser: t10sports).",
   "lastChecked": "Checked 17 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -14161,7 +14161,7 @@
   ],
   "url": "https://indiarunning.com/event/larsen__toubro_coastal_half_marathon_mumbai_41313",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 20 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -14457,6 +14457,27 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Fitistan).",
   "lastChecked": "Checked 22 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-nasha_chhodo_bharat_jodo_17667",
+  "name": "NASHA CHHODO BHARAT JODO",
+  "city": "Raipur",
+  "state": "Uttarakhand",
+  "zone": "North",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/nasha_chhodo_bharat_jodo_17667",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: test).",
+  "lastChecked": "Checked 23 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"

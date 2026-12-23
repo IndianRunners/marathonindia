@@ -1,7 +1,28 @@
 {
- "fetchedAt": "2026-12-23T02:29:20.605Z",
+ "fetchedAt": "2026-12-23T13:57:06.836Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
+  {
+   "title": "Beatrice Chebet to be International Event Ambassador for Tata Mumbai Marathon 2027",
+   "url": "https://thebridge.in/marathon/beatrice-chebet-event-ambassador-for-tata-mumbai-marathon-58765",
+   "date": "2026-12-23",
+   "published": "2026-12-23T10:30:07.000Z",
+   "source": "The Bridge"
+  },
+  {
+   "title": "Olympic champion Beatrice Chebet named International Event Ambassador for Mumbai Marathon",
+   "url": "https://www.hindustantimes.com/sports/others/olympic-champion-beatrice-chebet-named-international-event-ambassador-for-mumbai-marathon-101798017876781.html",
+   "date": "2026-12-23",
+   "published": "2026-12-23T09:25:48.000Z",
+   "source": "Hindustan Times Sports"
+  },
+  {
+   "title": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027",
+   "url": "https://sportstar.thehindu.com/athletics/beatrice-chebet-2-time-olympic-champion-ambassador-at-tata-mumbai-marathon-2027/article71847984.ece",
+   "date": "2026-12-23",
+   "published": "2026-12-23T08:05:23.000Z",
+   "source": "Sportstar (The Hindu)"
+  },
   {
    "title": "Start-line Crowding at India's Major Races",
    "url": "https://www.geeksonfeet.com/posts/indian-races-2026-start-line-crowding/",
@@ -39,6 +60,13 @@
   }
  ],
  "global": [
+  {
+   "title": "Bose Ultra Open Earbuds (Gen 2) Review: Comfy, Cute, and Built for the Long Run",
+   "url": "https://www.runnersworld.com/gear/a74722556/bose-ultra-open-earbuds-second-generation-review/",
+   "date": "2026-12-23",
+   "published": "2026-12-23T13:00:00.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "The Best Winter Marathon Training Strategy to Help You Stay Consistent and Build Race-Day Confidence",
    "url": "https://www.runnersworld.com/training/a74761446/winter-marathon-training-strategy/",
@@ -107,13 +135,6 @@
    "url": "https://www.runnersworld.com/training/a74698989/marathon-race-day-mistakes/",
    "date": "2026-12-14",
    "published": "2026-12-14T20:28:05.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "‘I Shouldn’t Be Here’: This Ultrarunner Didn’t Know His Marathon Pace and Signed Up for CIM on a Whim—Then Ran 2:09",
-   "url": "https://www.runnersworld.com/news/a74666100/david-sinclair-trail-running-cim/",
-   "date": "2026-12-11",
-   "published": "2026-12-11T18:06:18.000Z",
    "source": "Runner's World"
   },
   {
