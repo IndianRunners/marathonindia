@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T13:57:06.836Z",
+ "fetchedAt": "2026-12-23T20:00:25.074Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -31,13 +31,6 @@
    "source": "Geeks on Feet"
   },
   {
-   "title": "Kenya strengthens anti-doping measures; offenders could face large fines, upto three years in prison",
-   "url": "https://sportstar.thehindu.com/athletics/kenya-anti-doping-measures-new-rules-three-years-in-prison-large-fines-athletics-news/article71846537.ece",
-   "date": "2026-12-22",
-   "published": "2026-12-22T17:28:49.000Z",
-   "source": "Sportstar (The Hindu)"
-  },
-  {
    "title": "ITF Grassroot Coaching Program in Chennai",
    "url": "https://www.triathlonindia.com/latest/news/itf-grassroot-coaching-program-in-chennai",
    "date": "2026-12-17",
@@ -66,6 +59,13 @@
    "date": "2026-12-23",
    "published": "2026-12-23T13:00:00.000Z",
    "source": "Runner's World"
+  },
+  {
+   "title": "Alfie Manthorpe: \"You&#039;ve got to live like a 2:04 runner to run 2:04\"",
+   "url": "https://athleticsweekly.com/news/alfie-manthorpe-youve-got-to-live-like-a-204-runner-to-run-204-1040014587/",
+   "date": "2026-12-23",
+   "published": "2026-12-23T14:04:01.000Z",
+   "source": "Athletics Weekly"
   },
   {
    "title": "The Best Winter Marathon Training Strategy to Help You Stay Consistent and Build Race-Day Confidence",
