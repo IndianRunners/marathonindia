@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -704,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -11431,8 +11431,8 @@
   "id": "end-saturday-long-run-with-bagel-brigade",
   "name": "Saturday Long Run with Bagel Brigade",
   "city": "Hyderabad",
-  "state": "",
-  "zone": "",
+  "state": "Delhi",
+  "zone": "North",
   "sport": "run",
   "dateText": "12 Dec 2026",
   "month": "2026-12",
@@ -12860,7 +12860,7 @@
   "distances": [],
   "url": "https://indiarunning.com/event/beathlit_breakthrough_challenge_50132",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Leanpitch Technologies Pvt Ltd).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 16 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -14528,6 +14528,226 @@
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
+  ]
+ },
+ {
+  "id": "end-decathlon-adajan-launch-run",
+  "name": "Decathlon Adajan Launch Run",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/awaken-circle/events/dada9be1-c2a9-4c63-b59b-bcc51c5d22c9",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-navi-mumbai-mayor-marathon-2026-bib-expo",
+  "name": "Navi Mumbai Mayor Marathon 2026 - BIB Expo",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/stridersmiles/events/b3f0cfef-8c85-4d58-aa11-5158dda7481a",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-pass-it-on-shoe-collection-drive",
+  "name": "Pass It On Shoe Collection Drive",
+  "city": "Hyderabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/365runclub/events/833875c0-d88a-404a-a851-1b3a176ee9b4",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-bhag-s-jingle-jam-mumbai",
+  "name": "Bhag's Jingle Jam Mumbai",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/bhagclub/events/c3179367-5654-45fe-b462-8587c1ad803f",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-christmas-run-party",
+  "name": "Christmas Run & Party",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "25 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sacredspacerunclub/events/4c54b983-db3a-45ff-b88e-6f97083b3f37",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-christmas-track-run-with-replyall",
+  "name": "Christmas Track Run with Replyall",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "26 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/foundersrunningclubmumbai/events/9996e35d-4451-4efc-b231-bb7d7c1b2615",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-gnc-roc-mumbai-run",
+  "name": "GNC × ROC Mumbai Run",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "26 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/runofchampions/events/89450a2e-7a0d-4c12-a835-014c7b9b2966",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-christmas-run-and-groove",
+  "name": "Christmas - Run and Groove",
+  "city": "Indore",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "26 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/aurarunclub-indore/events/4851ec64-f333-4616-8cb9-bef85b68ef08",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-pilates-and-picante-manifest-edition",
+  "name": "Pilates and Picante: Manifest Edition",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "26 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sweatlikeagirl/events/d1781b79-45fa-4e6a-b600-066dac9dbe3f",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-christmas-night-run",
+  "name": "Christmas Night Run",
+  "city": "Calicut",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "26 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/brew-burn/events/79c425de-8abd-4b96-baea-9baa92459f3e",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-last-run-of-2026-night-run",
+  "name": "Last Run of 2026 Night Run",
+  "city": "Nashik",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "26 Dec 2026",
+  "month": "2026-12",
+  "scope": "near-pune",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/anabolic-club/events/e58dcfbc-3b56-47de-b06d-0cd8266605fe",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 24 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
   ]
  }
 ]
