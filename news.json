@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T20:00:25.074Z",
+ "fetchedAt": "2026-12-24T02:43:11.504Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -36,20 +36,6 @@
    "date": "2026-12-17",
    "published": "2026-12-17T11:06:35.824Z",
    "source": "Indian Triathlon Federation"
-  },
-  {
-   "title": "How to Build a Race Fueling Plan",
-   "url": "https://www.geeksonfeet.com/posts/race-fueling-plan-guide/",
-   "date": "2026-12-17",
-   "published": "2026-12-17T00:00:00.000Z",
-   "source": "Geeks on Feet"
-  },
-  {
-   "title": "Tata Steel World 25K Kolkata 2026 Route Preview",
-   "url": "https://www.geeksonfeet.com/posts/kolkata-tsk25k-route-preview-2026/",
-   "date": "2026-12-17",
-   "published": "2026-12-17T00:00:00.000Z",
-   "source": "Geeks on Feet"
   }
  ],
  "global": [
@@ -58,6 +44,13 @@
    "url": "https://www.runnersworld.com/gear/a74722556/bose-ultra-open-earbuds-second-generation-review/",
    "date": "2026-12-23",
    "published": "2026-12-23T13:00:00.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "Private Marathon Pacers Are Big Business. But What Are You Actually Paying For?",
+   "url": "https://www.runnersworld.com/news/a74784710/private-marathon-pacers-china/",
+   "date": "2026-12-23",
+   "published": "2026-12-23T20:55:06.000Z",
    "source": "Runner's World"
   },
   {
@@ -135,13 +128,6 @@
    "url": "https://www.runnersworld.com/training/a74698989/marathon-race-day-mistakes/",
    "date": "2026-12-14",
    "published": "2026-12-14T20:28:05.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "‘It Doesn’t Hurt to Be Kind’: Two Runners Carried a Third Across a Marathon Finish Line—and Helped Him Qualify for Boston",
-   "url": "https://www.runnersworld.com/news/a74663711/marathon-finish-line-help-cim/",
-   "date": "2026-12-11",
-   "published": "2026-12-11T19:50:13.000Z",
    "source": "Runner's World"
   }
  ]
