@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T02:43:11.504Z",
+ "fetchedAt": "2026-12-24T14:00:14.710Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -29,13 +29,6 @@
    "date": "2026-12-22",
    "published": "2026-12-22T00:00:00.000Z",
    "source": "Geeks on Feet"
-  },
-  {
-   "title": "ITF Grassroot Coaching Program in Chennai",
-   "url": "https://www.triathlonindia.com/latest/news/itf-grassroot-coaching-program-in-chennai",
-   "date": "2026-12-17",
-   "published": "2026-12-17T11:06:35.824Z",
-   "source": "Indian Triathlon Federation"
   }
  ],
  "global": [
