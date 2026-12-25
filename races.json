@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -620,13 +620,12 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K",
-   "Ultra"
+   "50K"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -704,7 +703,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -2014,7 +2013,7 @@
   ],
   "url": "https://indiarunning.com/event/rohtak_arathon_12123",
   "certification": "",
-  "note": "Listed on Endorfin; details per the event page.",
+  "note": "Listed on indiarunning.com (organiser: Kamera Varg Social trust).",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -4859,7 +4858,7 @@
   ],
   "url": "https://thehellrace.com/the-hell-race/white-sand-ultra/",
   "certification": "",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
@@ -8731,7 +8730,7 @@
   ],
   "url": "https://indiarunning.com/event/mumbai_unity_marathon__last_marathon_of_2026_73262",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Sukarma Events).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 25 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -13492,8 +13491,8 @@
   "id": "end-yuva-run",
   "name": "Yuva Run",
   "city": "Delhi/NCR",
-  "state": "",
-  "zone": "",
+  "state": "Delhi",
+  "zone": "North",
   "sport": "run",
   "dateText": "27 Dec 2026",
   "month": "2026-12",
@@ -13512,8 +13511,8 @@
   "id": "end-dwarka-runway-marathon-2026-edition-2",
   "name": "Dwarka Runway Marathon 2026  Edition-2",
   "city": "Delhi/NCR",
-  "state": "",
-  "zone": "",
+  "state": "Delhi",
+  "zone": "North",
   "sport": "run",
   "dateText": "27 Dec 2026",
   "month": "2026-12",
