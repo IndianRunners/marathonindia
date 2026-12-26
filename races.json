@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -704,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -8731,7 +8731,7 @@
   ],
   "url": "https://indiarunning.com/event/mumbai_unity_marathon__last_marathon_of_2026_73262",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Sukarma Events).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 25 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -14748,6 +14748,90 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-seniorcitizenwellnessprogramdelhi7thjanuary2026-20148",
+  "name": "Senior citizen wellness program - DELHI- 7th January 2026",
+  "city": "Lodhi Gardens",
+  "state": "Delhi",
+  "zone": "North",
+  "dateText": "7 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/seniorcitizenwellnessprogramdelhi7thjanuary2026-20148",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "lastChecked": "Checked 26 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-seniorcitizenwellnessprogramahmedabad13thjanuary2026-19980",
+  "name": "Senior citizen wellness program - AHMEDABAD- 13th January 2026",
+  "city": "Maharashtra Society",
+  "state": "Gujarat",
+  "zone": "West",
+  "dateText": "13 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://indiarunning.com/event/seniorcitizenwellnessprogramahmedabad13thjanuary2026-19980",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Fitpage).",
+  "lastChecked": "Checked 26 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-midday_neon_run_35057",
+  "name": "Mid-day Neon Run",
+  "city": "Thane West",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "30 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "3K",
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/midday_neon_run_35057",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: K.A.Sports and Events).",
+  "lastChecked": "Checked 26 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "gof-GF-1798270740229-KTBTD3",
+  "name": "Karnataka State Police Run",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "14 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://www.nebsports.in/ksp/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 26 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
   ]
  }
 ]
