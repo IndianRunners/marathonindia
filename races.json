@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -620,13 +620,12 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K",
-   "Ultra"
+   "50K"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -704,7 +703,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -4859,7 +4858,7 @@
   ],
   "url": "https://thehellrace.com/the-hell-race/white-sand-ultra/",
   "certification": "",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
@@ -14825,6 +14824,230 @@
    "10K"
   ],
   "url": "https://www.nebsports.in/ksp/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 26 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "end-og-run-into-the-new-year",
+  "name": "OG Run into the New Year",
+  "city": "Handmade",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/og-run-into-the-new-year",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-molten-run",
+  "name": "The Molten Run",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/hydra-run-club/events/f4603f0a-4aae-4f16-ab47-ca902c17be52",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-last-lap-2026",
+  "name": "The Last Lap 2026",
+  "city": "Ghaziabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sogaruns/events/5fefb314-97da-48f8-a8dd-f6069de4d661",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-why-morning-christmas-edition",
+  "name": "The Why Morning: Christmas Edition",
+  "city": "Navi Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/thewhyrunclub/events/b3925441-4049-4342-90d1-3f6f88404d55",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-hide-seek-run-2-0",
+  "name": "Hide & Seek Run 2.0",
+  "city": "Chennai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/xcetra-club/events/c7fa2c40-73e6-4352-9777-0fa3bfaeac1a",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sundaze-run",
+  "name": "Sundaze Run",
+  "city": "Nagpur",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/risenrun-club/events/ef6d8708-8eef-447a-b673-b7108ec4acc4",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-playmeet-sunday",
+  "name": "Playmeet Sunday",
+  "city": "Vadodara",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/orr-club/events/e6a91354-365b-4e0c-a274-d93df21f28c3",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-run-into-2027",
+  "name": "Run Into 2027",
+  "city": "Hyderabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/runnrave-hyd/events/dc4ea4fd-2b2d-4ae2-bf52-bdd1399a02b0",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-bhag-s-jingle-jam-bangalore",
+  "name": "Bhag's Jingle Jam Bangalore",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/bhagclub/events/45fe5e61-84b7-46c9-8045-913b960dc5d8",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-manhunt-run",
+  "name": "Manhunt Run",
+  "city": "Dehradun",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "27 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/zen-runclub/events/d441b077-c234-4e1d-a140-a8553a02a85f",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 26 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "gof-GF-1798111630143-LNA8KQ",
+  "name": "Kozhikode Marathon",
+  "city": "Kozhikode",
+  "state": "Kerala",
+  "zone": "South",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half"
+  ],
+  "url": "https://www.kozhikodemarathon.in",
   "ctaLabel": "Official race site",
   "certification": "",
   "note": "Listed on the Geeks on Feet race calendar.",
