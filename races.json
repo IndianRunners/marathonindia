@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -704,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -10388,7 +10388,8 @@
   "lastChecked": "Checked 4 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -12806,7 +12807,8 @@
   "lastChecked": "Checked 15 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -15255,6 +15257,66 @@
   "scope": "india",
   "distances": [],
   "url": "https://www.endorfin.run/running-events/9a791f72-ecf8-4b53-9e1e-fa0488cc4429",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-mulher-2-0-new-year-escape-into-the-sahyadris",
+  "name": "Mulher 2.0 - New Year Escape into the Sahyadris",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "31 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/awaken-circle/events/eac9a9f5-a067-40c7-b1d3-67e044b86fe3",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sunburn-reload-nye",
+  "name": "Sunburn Reload NYE",
+  "city": "Vadodara",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "31 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/orr-club/events/872622a0-1920-4076-b8f9-ec67b250d3dc",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-movement-football-cup-season-2",
+  "name": "The Movement Football Cup – Season 2",
+  "city": "Meerut",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/themovementclubmeerut/events/f9e5c926-0789-4c67-b01b-f013cb3db73e",
   "certification": "",
   "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
