@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 26 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 27 Dec 2026 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -703,7 +703,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -3287,7 +3287,8 @@
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -8794,11 +8795,12 @@
   ],
   "url": "https://indiarunning.com/event/national_youth_day_marathon_2027_50756",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Vivekananda Youth Forum).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 25 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -8888,7 +8890,8 @@
   "lastChecked": "Checked 26 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -11241,7 +11244,8 @@
   "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -14475,7 +14479,7 @@
   ],
   "url": "https://indiarunning.com/event/nasha_chhodo_bharat_jodo_17667",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: test).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 23 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -15055,6 +15059,186 @@
   "source": "geeksonfeet.com/races",
   "sources": [
    "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "end-sbi-green-marathon-s7-trivendrum",
+  "name": "SBI Green Marathon S7\t Trivendrum",
+  "city": "",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/d1b040a8-db9f-4c46-8e9a-12c92f9c50b8",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sbi-green-marathon-s7-thiruvananthapuram",
+  "name": "SBI Green Marathon S7 Thiruvananthapuram",
+  "city": "",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/06c401e4-bd1c-47bb-8729-082ec42eb329",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-mood-of-delhi-dwarka-run-1-0",
+  "name": "Mood Of Delhi Dwarka Run 1.0",
+  "city": "Delhi/NCR",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/moodofdelhidwarkarun10-54055",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-heritage-run",
+  "name": "Heritage Run",
+  "city": "Nagpur",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/daudle-runclub/events/ec3c1298-d0ff-44d6-9e14-4929574ea860",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-stride-2027",
+  "name": "Stride 2027",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/awaken-circle/events/b9a5f8d8-211a-4143-bb6a-cdd18341d212",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sambalpur-half-marathon-season-4",
+  "name": "Sambalpur Half Marathon Season 4",
+  "city": "Bhubaneswar",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/rebuildtime-fitnessclub/events/b65c05ee-6064-4fcc-b617-ec7638915962",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-ndurox-jaipur-edition",
+  "name": "NDUROX — Jaipur Edition",
+  "city": "Jaipur",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/jaipurrunnersclub/events/366b35bd-4002-4139-94c1-b990b97eb910",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-ndurox-fitness-race",
+  "name": "NDUROX Fitness Race",
+  "city": "Jaipur",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/jaipurrunnersclub/events/e6ee3cf0-52a7-4161-b7ac-e8025815988e",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-stride-2027-half-marathon",
+  "name": "Stride 2027 Half Marathon",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/awaken-circle/events/c4d32a48-c5c9-484a-8ac4-13a59358bc42",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
   ]
  }
 ]

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T18:55:47.247Z",
+ "fetchedAt": "2026-12-27T01:37:46.377Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -18,6 +18,13 @@
   }
  ],
  "global": [
+  {
+   "title": "The Absolute Best Workout to Train for a 10K",
+   "url": "https://www.runnersworld.com/advanced/a74794464/10k-workout-training-plan/",
+   "date": "2026-12-26",
+   "published": "2026-12-26T20:13:18.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "Bose Ultra Open Earbuds (Gen 2) Review: Comfy, Cute, and Built for the Long Run",
    "url": "https://www.runnersworld.com/gear/a74722556/bose-ultra-open-earbuds-second-generation-review/",
@@ -93,13 +100,6 @@
    "url": "https://www.runnersworld.com/news/a74710801/honolulu-marathon-inspiring-finish/",
    "date": "2026-12-15",
    "published": "2026-12-15T18:49:18.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "She Collapsed Inches from the Finish—Then Crawled Across the Line to Qualify for the Olympic Trials",
-   "url": "https://www.runnersworld.com/news/a74696632/jennifer-davis-marathon-olympic-trials/",
-   "date": "2026-12-14",
-   "published": "2026-12-14T18:06:15.000Z",
    "source": "Runner's World"
   },
   {
