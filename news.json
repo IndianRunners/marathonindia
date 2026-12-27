@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T01:37:46.377Z",
+ "fetchedAt": "2026-12-27T13:28:50.312Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -18,6 +18,13 @@
   }
  ],
  "global": [
+  {
+   "title": "Now’s the Time to Plan Your 2027 Training Calendar. Here’s How to Structure the Year for Your Best Performances.",
+   "url": "https://www.runnersworld.com/training/a74733553/running-periodization-plan/",
+   "date": "2026-12-27",
+   "published": "2026-12-27T13:00:00.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "The Absolute Best Workout to Train for a 10K",
    "url": "https://www.runnersworld.com/advanced/a74794464/10k-workout-training-plan/",
@@ -100,13 +107,6 @@
    "url": "https://www.runnersworld.com/news/a74710801/honolulu-marathon-inspiring-finish/",
    "date": "2026-12-15",
    "published": "2026-12-15T18:49:18.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "6 Mistakes That Cost These Marathoners Their Race Day—and Coach-Backed Strategies to Avoid Them Yourself",
-   "url": "https://www.runnersworld.com/training/a74698989/marathon-race-day-mistakes/",
-   "date": "2026-12-14",
-   "published": "2026-12-14T20:28:05.000Z",
    "source": "Runner's World"
   }
  ]

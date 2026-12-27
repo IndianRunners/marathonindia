@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -620,12 +620,13 @@
   "month": "2027-02",
   "scope": "india ultra",
   "distances": [
-   "50K"
+   "50K",
+   "Ultra"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page. Distance list differs between manual entry and punerunners - verify.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -703,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -4859,7 +4860,7 @@
   ],
   "url": "https://thehellrace.com/the-hell-race/white-sand-ultra/",
   "certification": "",
-  "note": "Listed on the Geeks on Feet race calendar.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
@@ -7643,7 +7644,8 @@
   "lastChecked": "Checked 20 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
-   "indiarunning.com"
+   "indiarunning.com",
+   "endorfin.run"
   ]
  },
  {
@@ -15233,6 +15235,26 @@
   "scope": "india",
   "distances": [],
   "url": "https://www.endorfin.run/clubs/awaken-circle/events/c4d32a48-c5c9-484a-8ac4-13a59358bc42",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sbi-green-marathon-s7-jaipur",
+  "name": "SBI Green Marathon S7  Jaipur",
+  "city": "",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/9a791f72-ecf8-4b53-9e1e-fa0488cc4429",
   "certification": "",
   "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 27 Dec 2026 on endorfin.run",
