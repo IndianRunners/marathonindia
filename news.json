@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T02:14:35.616Z",
+ "fetchedAt": "2026-12-28T16:51:16.234Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -18,6 +18,20 @@
   }
  ],
  "global": [
+  {
+   "title": "2026 review: the best of road running",
+   "url": "https://athleticsweekly.com/news/2026-review-the-best-of-road-running-1040014552/",
+   "date": "2026-12-28",
+   "published": "2026-12-28T06:39:21.000Z",
+   "source": "Athletics Weekly"
+  },
+  {
+   "title": "Patrick Dever and Louise Small win Ribble Valley 10km",
+   "url": "https://athleticsweekly.com/news/patrick-dever-and-louise-small-win-ribble-valley-10km-1040014720/",
+   "date": "2026-12-28",
+   "published": "2026-12-28T13:28:20.000Z",
+   "source": "Athletics Weekly"
+  },
   {
    "title": "Now’s the Time to Plan Your 2027 Training Calendar. Here’s How to Structure the Year for Your Best Performances.",
    "url": "https://www.runnersworld.com/training/a74733553/running-periodization-plan/",
@@ -45,13 +59,6 @@
    "date": "2026-12-23",
    "published": "2026-12-23T20:55:06.000Z",
    "source": "Runner's World"
-  },
-  {
-   "title": "Alfie Manthorpe: \"You&#039;ve got to live like a 2:04 runner to run 2:04\"",
-   "url": "https://athleticsweekly.com/news/alfie-manthorpe-youve-got-to-live-like-a-204-runner-to-run-204-1040014587/",
-   "date": "2026-12-23",
-   "published": "2026-12-23T14:04:01.000Z",
-   "source": "Athletics Weekly"
   },
   {
    "title": "The Best Winter Marathon Training Strategy to Help You Stay Consistent and Build Race-Day Confidence",

@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -704,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -11243,7 +11243,7 @@
   ],
   "url": "https://indiarunning.com/event/bgre_powai_run_2027_44682",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Rotary Club Of Mumbai Lakers).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 9 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -15323,6 +15323,213 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-baerun-100-end-of-year-party",
+  "name": "BAERUN #100 End of Year Party",
+  "city": "Bhubaneswar",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "30 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/bae-run-club/events/295fde17-cc8b-4fbe-b8b6-98893caec49a",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 28 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-ic-colony-night-run",
+  "name": "IC Colony Night Run",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "30 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/geno-move/events/48feb3d0-1347-437f-9032-55678d23bb22",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 28 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-last-run-coffee-rave-of-the-year",
+  "name": "The Last Run & Coffee Rave of the Year",
+  "city": "Meerut",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "31 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/themovementclubmeerut/events/6819d4bf-7fb5-4471-9c0a-df81dc988051",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 28 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-one-last-5k-night-run",
+  "name": "One Last 5K Night Run",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "31 Dec 2026",
+  "month": "2026-12",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/chalyaaar/events/2d5b4073-ec64-48eb-b187-4812e2d9be26",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 28 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-hello-2027-e-city",
+  "name": "Hello, 2027! - E-City",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "1 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/chalyaaar/events/b25bf08c-a5db-4624-b417-f0e2b75500cd",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 28 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-meerut-pickleball-tournament",
+  "name": "Meerut Pickleball Tournament",
+  "city": "Meerut",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/themovementclubmeerut/events/1ab4aedb-ad2f-404e-918f-132a2661aed8",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 28 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-vayun-1-run-pool-party",
+  "name": "Vayun +1 Run & Pool Party",
+  "city": "Pune",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "pune",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/ananta-runclub/events/112ddb1b-ed6c-4fa0-83c0-96bf52ae1f07",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 28 Dec 2026 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-pacexlibasrunandrave-27729",
+  "name": "PACE X LIBAS, RUN and RAVE",
+  "city": "4th T Block East",
+  "state": "Karnataka",
+  "zone": "South",
+  "dateText": "10 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/pacexlibasrunandrave-27729",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Book of Youth).",
+  "lastChecked": "Checked 28 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kanyakuamricoastal_run_2027_25660",
+  "name": "KanyakuamriCoastal Run 2027",
+  "city": "Kanniyakumari",
+  "state": "Tamil Nadu",
+  "zone": "South",
+  "dateText": "17 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kanyakuamricoastal_run_2027_25660",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Gensysis technologies).",
+  "lastChecked": "Checked 28 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-puri_beach_marathon_6th_edition_31047",
+  "name": "Puri Beach Marathon 6th edition",
+  "city": "Puri",
+  "state": "Odisha",
+  "zone": "East",
+  "dateText": "14 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "Half"
+  ],
+  "url": "https://puribeachmarathon.com",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Bhubaneswar Cycling and adventure Club).",
+  "lastChecked": "Checked 28 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
   ]
  }
 ]
