@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T16:51:16.234Z",
+ "fetchedAt": "2026-12-29T04:17:12.108Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -8,16 +8,16 @@
    "date": "2026-12-23",
    "published": "2026-12-23T10:30:07.000Z",
    "source": "The Bridge"
-  },
-  {
-   "title": "Start-line Crowding at India's Major Races",
-   "url": "https://www.geeksonfeet.com/posts/indian-races-2026-start-line-crowding/",
-   "date": "2026-12-22",
-   "published": "2026-12-22T00:00:00.000Z",
-   "source": "Geeks on Feet"
   }
  ],
  "global": [
+  {
+   "title": "A Fitness Influencer Bragged Online About His Sub-3 Marathon. It Turns Out He Only Ran Half of It.",
+   "url": "https://www.runnersworld.com/news/a74805773/a-fitness-influencer-bragged-online-about-his-sub-3-marathon-it-turns-out-he-only-ran-half-of-it/",
+   "date": "2026-12-28",
+   "published": "2026-12-28T21:54:46.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "2026 review: the best of road running",
    "url": "https://athleticsweekly.com/news/2026-review-the-best-of-road-running-1040014552/",
@@ -100,13 +100,6 @@
    "url": "https://www.runnersworld.com/news/a74698428/ikea-marathon-report/",
    "date": "2026-12-16",
    "published": "2026-12-16T16:44:47.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "How to Run a Sub-5-Hour Marathon, According to Coaches",
-   "url": "https://www.runnersworld.com/training/a74700132/sub-5-hour-marathon-training/",
-   "date": "2026-12-15",
-   "published": "2026-12-15T18:26:45.000Z",
    "source": "Runner's World"
   },
   {

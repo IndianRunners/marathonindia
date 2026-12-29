@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T16:50:58.351Z",
+ "fetchedAt": "2026-12-29T04:17:01.023Z",
  "races": 715,
  "upcoming": 250,
  "sources": [
@@ -16,6 +16,6 @@
   "endorfin.run running-events",
   "official multisport event sites (IRONMAN, Zuuperman, Bergman, DuYoska, Pune Grand Tour)"
  ],
- "runUrl": "https://github.com/IndianRunners/marathonindia/actions/runs/52340748885",
+ "runUrl": "https://github.com/IndianRunners/marathonindia/actions/runs/52447087979",
  "connectorErrors": []
 }
