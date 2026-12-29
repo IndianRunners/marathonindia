@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -704,7 +704,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -15528,6 +15528,336 @@
   "certification": "",
   "note": "Listed on indiarunning.com (organiser: Bhubaneswar Cycling and adventure Club).",
   "lastChecked": "Checked 28 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatkorba-19522",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -KORBA",
+  "city": "Ghantaghar",
+  "state": "Chhattisgarh",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatkorba-19522",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatnashik-19839",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -NASHIK",
+  "city": "Matoshree Nagar",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatnashik-19839",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatgondia-19971",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -GONDIA",
+  "city": "Sindhi Colony",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatgondia-19971",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatlatur-20098",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -LATUR",
+  "city": "Chatrapati Chowk",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatlatur-20098",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatyavatmal-20241",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -YAVATMAL",
+  "city": "Pangari",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatyavatmal-20241",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatgoa-20358",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -GOA",
+  "city": "Bambolim",
+  "state": "Goa",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatgoa-20358",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatahemdabad-20612",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -Ahemdabad",
+  "city": "PRL Colony",
+  "state": "Gujarat",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatahemdabad-20612",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatjalgaon-20725",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -Jalgaon",
+  "city": "Jai Nagar",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatjalgaon-20725",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatwardha-20820",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -Wardha",
+  "city": "MIDC",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatwardha-20820",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatjalna-20878",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -Jalna",
+  "city": "Ram Nagar",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "9 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatjalna-20878",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatjabalpur-18379",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -JABALPUR",
+  "city": "Cobra Ground",
+  "state": "Madhya Pradesh",
+  "zone": "West",
+  "dateText": "16 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatjabalpur-18379",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatkatni-18536",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -KATNI",
+  "city": "Katni",
+  "state": "Madhya Pradesh",
+  "zone": "West",
+  "dateText": "16 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatkatni-18536",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatraigarh-18860",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -RAIGARH",
+  "city": "Raigarh",
+  "state": "Chhattisgarh",
+  "zone": "West",
+  "dateText": "16 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatraigarh-18860",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-kurukshetra_hill_run_34703",
+  "name": "Kurukshetra Hill Run",
+  "city": "Lavale",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "24 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K"
+  ],
+  "url": "https://indiarunning.com/event/kurukshetra_hill_run_34703",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Flame University).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
+  ]
+ },
+ {
+  "id": "ir-lotus_juhu_half_marathon_35883",
+  "name": "Lotus Juhu Half Marathon",
+  "city": "Juhu",
+  "state": "Maharashtra",
+  "zone": "West",
+  "dateText": "7 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "4K",
+   "10K",
+   "21K"
+  ],
+  "url": "https://indiarunning.com/event/lotus_juhu_half_marathon_35883",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Blue Umbrella).",
+  "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
