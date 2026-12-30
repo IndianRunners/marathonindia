@@ -1,23 +1,30 @@
 {
- "fetchedAt": "2026-12-30T02:45:42.528Z",
+ "fetchedAt": "2026-12-30T14:28:22.937Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
+  {
+   "title": "Mumbai Marathon 2027: Two-time champion Berhanu, Asian Games gold medallist Eshete lead international elite field",
+   "url": "https://sportstar.thehindu.com/athletics/mumbai-marathon-2027-prize-money-international-field-berhanu-eshete/article71871660.ece",
+   "date": "2026-12-30",
+   "published": "2026-12-30T07:38:11.000Z",
+   "source": "Sportstar (The Hindu)"
+  },
   {
    "title": "7 Ideas to Move the Needle in 2027",
    "url": "https://www.geeksonfeet.com/posts/finding-next-percent-7-ideas-2027/",
    "date": "2026-12-29",
    "published": "2026-12-29T00:00:00.000Z",
    "source": "Geeks on Feet"
-  },
-  {
-   "title": "Beatrice Chebet to be International Event Ambassador for Tata Mumbai Marathon 2027",
-   "url": "https://thebridge.in/marathon/beatrice-chebet-event-ambassador-for-tata-mumbai-marathon-58765",
-   "date": "2026-12-23",
-   "published": "2026-12-23T10:30:07.000Z",
-   "source": "The Bridge"
   }
  ],
  "global": [
+  {
+   "title": "2026: the year in athletics",
+   "url": "https://athleticsweekly.com/news/2026-the-year-in-athletics-1040014554/",
+   "date": "2026-12-30",
+   "published": "2026-12-30T11:00:30.000Z",
+   "source": "Athletics Weekly"
+  },
   {
    "title": "The 12 Best 2027 Spring Half Marathons",
    "url": "https://www.runnersworld.com/races-places/a71107347/best-half-marathons-in-spring/",
@@ -45,13 +52,6 @@
    "date": "2026-12-28",
    "published": "2026-12-28T21:54:46.000Z",
    "source": "Runner's World"
-  },
-  {
-   "title": "2026 review: the best of road running",
-   "url": "https://athleticsweekly.com/news/2026-review-the-best-of-road-running-1040014552/",
-   "date": "2026-12-28",
-   "published": "2026-12-28T06:39:21.000Z",
-   "source": "Athletics Weekly"
   },
   {
    "title": "Patrick Dever and Louise Small win Ribble Valley 10km",

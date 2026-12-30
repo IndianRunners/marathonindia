@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -577,19 +577,25 @@
   "city": "New Delhi",
   "state": "Delhi",
   "dateText": "2027 date not announced. Last edition 8 March 2026. Date to be announced",
-  "month": "",
+  "month": "2027-03",
   "scope": "india ultra",
   "distances": [
-   "50K"
+   "50K",
+   "10K",
+   "25K"
   ],
   "url": "https://itra.run/Races/RaceDetails/Bhatti.Mines.Ultra.50K/2026/111129",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": " Distance list differs between manual entry and punerunners - verify.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
-  "ctaLabel": "Official race site"
+  "ctaLabel": "Official race site",
+  "sources": [
+   "punerunners.com/races",
+   "geeksonfeet.com/races"
+  ]
  },
  {
   "id": "bmf-ultra",
@@ -621,6 +627,7 @@
   "scope": "india ultra",
   "distances": [
    "50K",
+   "32K",
    "Ultra"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
@@ -632,7 +639,8 @@
   "zone": "North",
   "sources": [
    "punerunners.com/races",
-   "thehellrace.com"
+   "thehellrace.com",
+   "geeksonfeet.com/races"
   ],
   "ctaLabel": "Official race site"
  },
@@ -704,7 +712,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -3461,7 +3469,8 @@
   "distances": [
    "5K",
    "10K",
-   "21K"
+   "21K",
+   "2K"
   ],
   "url": "https://indiarunning.com/event/mainpat_hill_marathon_72491",
   "certification": "",
@@ -15910,6 +15919,106 @@
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
+  ]
+ },
+ {
+  "id": "gof-GF-1798429380045-XEEXPI",
+  "name": "Guwahati International Marathon",
+  "city": "Guwahati",
+  "state": "Assam",
+  "zone": "East",
+  "dateText": "7 Feb 2027",
+  "month": "2027-02",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "Full"
+  ],
+  "url": "https://www.guwahatiinternationalmarathon.org/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 30 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1798429202625-N51XR4",
+  "name": "Golden Pagoda Marathon 3.0",
+  "city": "Namsai",
+  "state": "Arunachal Pradesh",
+  "zone": "East",
+  "dateText": "14 Mar 2027",
+  "month": "2027-03",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K",
+   "Half",
+   "Full"
+  ],
+  "url": "https://thegoldenpagoda.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 30 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1798403511994-SFN3MJ",
+  "name": "Great Himalayan Running Festival 2027",
+  "city": "Manali",
+  "state": "Himachal Pradesh",
+  "zone": "North",
+  "dateText": "19 Jun 2027",
+  "month": "2027-06",
+  "scope": "india",
+  "distances": [
+   "Full",
+   "480K",
+   "80K"
+  ],
+  "url": "https://thehellrace.com/the-hell-race/great-himalayan-running-festival/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 30 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "gof-GF-1798403512137-UTW84H",
+  "name": "Ladakh Umling La Challenge 2027",
+  "city": "Umling La",
+  "state": "Ladakh",
+  "zone": "North",
+  "dateText": "10 Jul 2027",
+  "month": "2027-07",
+  "scope": "india",
+  "distances": [
+   "10K",
+   "Half",
+   "Full",
+   "50K",
+   "70K"
+  ],
+  "url": "https://ladakhumlinglachallenge.sarmang.com/",
+  "ctaLabel": "Official race site",
+  "certification": "",
+  "note": "Listed on the Geeks on Feet race calendar.",
+  "lastChecked": "Checked 30 Dec 2026 on geeksonfeet.com/races",
+  "source": "geeksonfeet.com/races",
+  "sources": [
+   "geeksonfeet.com/races"
   ]
  }
 ]
