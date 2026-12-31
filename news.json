@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T14:28:22.937Z",
+ "fetchedAt": "2026-12-31T02:49:53.067Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -18,6 +18,13 @@
   }
  ],
  "global": [
+  {
+   "title": "Why Making a Film Is a Lot Like Running a Marathon",
+   "url": "https://www.runnersworld.com/news/a74818913/marathon-training-filmmaking-lessons/",
+   "date": "2026-12-30",
+   "published": "2026-12-30T20:37:33.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "2026: the year in athletics",
    "url": "https://athleticsweekly.com/news/2026-the-year-in-athletics-1040014554/",
@@ -114,13 +121,6 @@
    "url": "https://www.runnersworld.com/training/a74465234/2027-nyc-half-marathon-runners-world/",
    "date": "2026-12-18",
    "published": "2026-12-18T17:57:35.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "‘This Is Not the Finish Line’: He Ran 292 Marathons Across South America Before a Crash Nearly Killed Him",
-   "url": "https://www.runnersworld.com/news/a74724170/mike-humphreys-south-america-run/",
-   "date": "2026-12-17",
-   "published": "2026-12-17T16:55:30.000Z",
    "source": "Runner's World"
   }
  ]
