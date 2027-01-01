@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -124,7 +124,7 @@
   ],
   "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 31 Dec 2026 on the registration page",
+  "lastChecked": "Fees re-checked 1 Jan 2027 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -627,13 +627,12 @@
   "scope": "india ultra",
   "distances": [
    "50K",
-   "32K",
-   "Ultra"
+   "32K"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -712,7 +711,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -15623,7 +15622,7 @@
   ],
   "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatlatur-20098",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 29 Dec 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -16019,6 +16018,208 @@
   "source": "geeksonfeet.com/races",
   "sources": [
    "geeksonfeet.com/races"
+  ]
+ },
+ {
+  "id": "end-runifinity-2027-start-strong-go-limitless",
+  "name": "Runifinity 2027 – Start Strong, Go Limitless",
+  "city": "Hyderabad",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "1 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/running-events/RISG27",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-new-year-community-run",
+  "name": "New Year Community Run",
+  "city": "Surat",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "1 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/frcsurat/events/d78b74e9-2e69-4391-a4cb-e038b8ad525b",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-10k-new-year-run",
+  "name": "10K New Year Run",
+  "city": "Jaipur",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "1 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/realarcclub/events/db56ff2c-9b99-4d63-ad92-6fd070384272",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-new-year-s-day-run",
+  "name": "New Year's Day Run",
+  "city": "Pune",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "1 Jan 2027",
+  "month": "2027-01",
+  "scope": "pune",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/wepersist-club/events/fc8212fd-3a18-4977-ae24-4c5b3f78ca09",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-sand-sweat-hybrid-beach-challenge",
+  "name": "Sand & Sweat Hybrid Beach Challenge",
+  "city": "Chennai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/vamos-run-club/events/4fe098aa-df24-47b2-aa5c-b769a90ad287",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-track-day",
+  "name": "Track Day",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/therunbayclub/events/6d8606a5-ec5b-4885-81b3-939fa9ceec89",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-trail-running-series-season-2-episode-1",
+  "name": "Trail Running Series – Season 2, Episode 1",
+  "city": "Gurugram",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/runwithme-club/events/55841688-ed92-4cf5-b0d4-352ab9c8ae09",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-mile-performance-session-01",
+  "name": "Mile Performance - Session 01",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/mile-runclub/events/e0893681-9277-43b1-8204-ac275d4a88cd",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-tennis",
+  "name": "Tennis",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sweatlikeagirl/events/7b1f2e2f-0d68-4f1f-a2fa-b5b72dbdc085",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-mela-run",
+  "name": "The Mela Run",
+  "city": "Thane",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "2 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/rukna-manahai/events/50380750-e1af-48d1-86e4-58a462522c48",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 1 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
   ]
  }
 ]

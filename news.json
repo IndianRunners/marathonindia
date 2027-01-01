@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T14:40:01.199Z",
+ "fetchedAt": "2027-01-01T02:48:22.340Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -11,6 +11,13 @@
   }
  ],
  "global": [
+  {
+   "title": "Should You Make Your First Marathon Your New Year’s Resolution? How a Sport Social Worker Helped Me Decide If I’m Ready.",
+   "url": "https://www.runnersworld.com/training/a74806707/first-marathon-new-years-resolution/",
+   "date": "2026-12-31",
+   "published": "2026-12-31T17:54:43.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "Why Making a Film Is a Lot Like Running a Marathon",
    "url": "https://www.runnersworld.com/news/a74818913/marathon-training-filmmaking-lessons/",
@@ -38,13 +45,6 @@
    "date": "2026-12-29",
    "published": "2026-12-29T21:40:32.000Z",
    "source": "Runner's World"
-  },
-  {
-   "title": "2026 review: the best of off-road running",
-   "url": "https://athleticsweekly.com/news/2026-review-the-best-of-off-road-running-1040014553/",
-   "date": "2026-12-29",
-   "published": "2026-12-29T06:36:57.000Z",
-   "source": "Athletics Weekly"
   },
   {
    "title": "A Fitness Influencer Bragged Online About His Sub-3 Marathon. It Turns Out He Only Ran Half of It.",
@@ -100,13 +100,6 @@
    "url": "https://www.runnersworld.com/training/a74746524/quantity-vs-quality-miles-race-training/",
    "date": "2026-12-21",
    "published": "2026-12-21T14:42:01.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "Run the 2027 United Airlines New York City Half Marathon With Runner’s World",
-   "url": "https://www.runnersworld.com/training/a74465234/2027-nyc-half-marathon-runners-world/",
-   "date": "2026-12-18",
-   "published": "2026-12-18T17:57:35.000Z",
    "source": "Runner's World"
   }
  ]
