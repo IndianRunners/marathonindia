@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -627,12 +627,13 @@
   "scope": "india ultra",
   "distances": [
    "50K",
-   "32K"
+   "32K",
+   "Ultra"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "Listed on the Geeks on Feet race calendar.",
+  "note": "The Hell Race organiser listing; venue per the race page.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -711,7 +712,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -16220,6 +16221,28 @@
   "source": "endorfin.run",
   "sources": [
    "endorfin.run"
+  ]
+ },
+ {
+  "id": "ir-kisnadiamondmarathon2027runforswachhbharatgandhinagar-20510",
+  "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -Gandhinagar",
+  "city": "Gandhinagar",
+  "state": "Gujarat",
+  "zone": "West",
+  "dateText": "16 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "5K",
+   "10K"
+  ],
+  "url": "https://indiarunning.com/event/kisnadiamondmarathon2027runforswachhbharatgandhinagar-20510",
+  "certification": "",
+  "note": "Listed on indiarunning.com (organiser: Hari Krishna Charitable Trust).",
+  "lastChecked": "Checked 1 Jan 2027 on indiarunning.com",
+  "source": "indiarunning.com",
+  "sources": [
+   "indiarunning.com"
   ]
  }
 ]

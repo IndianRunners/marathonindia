@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T02:48:22.340Z",
+ "fetchedAt": "2027-01-01T15:03:52.331Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -11,6 +11,20 @@
   }
  ],
  "global": [
+  {
+   "title": "The Best Marathon Training Plans for Every Level of Runner",
+   "url": "https://www.runnersworld.com/training/a19492479/marathon-training-plans/",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:25:00.000Z",
+   "source": "Runner's World"
+  },
+  {
+   "title": "The Best Half Marathon Training Plans for Every Level of Runner",
+   "url": "https://www.runnersworld.com/training/a20843627/half-marathon-training-for-beginners/",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:35:00.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "Should You Make Your First Marathon Your New Year’s Resolution? How a Sport Social Worker Helped Me Decide If I’m Ready.",
    "url": "https://www.runnersworld.com/training/a74806707/first-marathon-new-years-resolution/",
@@ -82,24 +96,10 @@
    "source": "Runner's World"
   },
   {
-   "title": "The Best Winter Marathon Training Strategy to Help You Stay Consistent and Build Race-Day Confidence",
-   "url": "https://www.runnersworld.com/training/a74761446/winter-marathon-training-strategy/",
-   "date": "2026-12-22",
-   "published": "2026-12-22T16:57:03.000Z",
-   "source": "Runner's World"
-  },
-  {
    "title": "The Runner’s World 2027 Half Marathon and Marathon Calendar",
    "url": "https://www.runnersworld.com/races-places/a74182621/2027-race-calendar/",
    "date": "2026-12-22",
    "published": "2026-12-22T19:54:01.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "How to Strike a Balance Between Quantity and Quality of Your Mileage When Training for Long Distances",
-   "url": "https://www.runnersworld.com/training/a74746524/quantity-vs-quality-miles-race-training/",
-   "date": "2026-12-21",
-   "published": "2026-12-21T14:42:01.000Z",
    "source": "Runner's World"
   }
  ]
