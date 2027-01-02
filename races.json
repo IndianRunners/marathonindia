@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -711,7 +711,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "run-bhopal-run",
@@ -3170,7 +3170,7 @@
   ],
   "url": "https://indiarunning.com/event/aamchimumbaimarathon03012027-28729",
   "certification": "",
-  "note": "Listed on Endorfin; details per the event page.",
+  "note": "Listed on indiarunning.com (organiser: Omega events).",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -11410,7 +11410,8 @@
    "1K",
    "3K",
    "5K",
-   "10K"
+   "10K",
+   "21.1K"
   ],
   "url": "https://indiarunning.com/event/aamra_prabashi_unity_run_28916",
   "certification": "",

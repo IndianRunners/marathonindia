@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T02:44:00.975Z",
+ "fetchedAt": "2027-01-02T13:50:44.200Z",
  "note": "India items are running and triathlon coverage from Indian media, published within the last 7 days; global items are filtered to marathon and road-running news. Titles, links and dates are the publishers own.",
  "india": [
   {
@@ -11,6 +11,13 @@
   }
  ],
  "global": [
+  {
+   "title": "I Used to Do My Long Runs Too Fast. Making These 3 Tweaks Helped Me Finish My First Marathon After a DNF.",
+   "url": "https://www.runnersworld.com/training/a74784161/marathon-training-long-runs-too-fast/",
+   "date": "2027-01-02",
+   "published": "2027-01-02T13:00:00.000Z",
+   "source": "Runner's World"
+  },
   {
    "title": "The Best Marathon Training Plans for Every Level of Runner",
    "url": "https://www.runnersworld.com/training/a19492479/marathon-training-plans/",
@@ -93,13 +100,6 @@
    "url": "https://www.runnersworld.com/news/a74784710/private-marathon-pacers-china/",
    "date": "2026-12-23",
    "published": "2026-12-23T20:55:06.000Z",
-   "source": "Runner's World"
-  },
-  {
-   "title": "The Runner’s World 2027 Half Marathon and Marathon Calendar",
-   "url": "https://www.runnersworld.com/races-places/a74182621/2027-race-calendar/",
-   "date": "2026-12-22",
-   "published": "2026-12-22T19:54:01.000Z",
    "source": "Runner's World"
   }
  ]
