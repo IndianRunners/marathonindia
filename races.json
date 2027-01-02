@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -711,7 +711,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -3170,7 +3170,7 @@
   ],
   "url": "https://indiarunning.com/event/aamchimumbaimarathon03012027-28729",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Omega events).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -16243,6 +16243,250 @@
   "source": "indiarunning.com",
   "sources": [
    "indiarunning.com"
+  ]
+ },
+ {
+  "id": "end-sunday-long-run-28k",
+  "name": "Sunday Long Run (28K)",
+  "city": "Mumbai",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/bombayrunning/events/4176b026-b513-4f47-bbe6-73c45cf5a690",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-21k-new-year-kickoff-run",
+  "name": "21K New Year Kickoff Run",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/theavgrunclub/events/81d4e5da-c0f5-46e1-b467-21a15c0da0da",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-1st-anniversary-5k-run",
+  "name": "1st Anniversary 5K Run",
+  "city": "Guwahati",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/roadkin/events/63d582d3-f9df-4622-9183-23c05cfcee5a",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-new-year-promenade-run",
+  "name": "New Year Promenade Run",
+  "city": "Bengaluru",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/sistersinsweat-in/events/699b605c-f432-4a21-803d-ebd997b5c7ab",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-beach-run-with-travlounge",
+  "name": "Beach Run with Travlounge",
+  "city": "Calicut",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/brew-burn/events/abd1e8db-c137-407d-8e5b-4d1dd27bde2b",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-bass-run",
+  "name": "Bass Run",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/daudedilli/events/d09b1845-06a9-4a20-b23a-d1628c170251",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-dj-on-wheels-bass-run",
+  "name": "DJ on Wheels Bass Run",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/daudedilli/events/e1efe11b-f386-4d8f-8a27-5706b90df832",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-pickleball-zumba-rave",
+  "name": "Pickleball + Zumba Rave",
+  "city": "Thane",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/therunclubthane/events/cbf0ddb0-94dd-4b8b-9a9e-6ff9852b0e9f",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-the-launch-run",
+  "name": "The Launch Run",
+  "city": "Pune",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "pune",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/7amcommunity/events/abf002ea-2371-4cbb-a879-1059fe378edf",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-first-run-of-2027-rohini-run",
+  "name": "First Run of 2027: Rohini Run",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "zone": "North",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "india",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/5amsocialrunclub/events/15553217-5459-4eb9-9c66-2db46c9beff0",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-run-rave-2027-season-opener",
+  "name": "Run & Rave 2027 Season Opener",
+  "city": "Pune",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "pune",
+  "distances": [
+   "Community ride"
+  ],
+  "url": "https://www.endorfin.run/clubs/alpharunclub/events/76006ab7-db5e-49ea-a869-6903cf3a0988",
+  "certification": "",
+  "note": "Community ride, not a timed race; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "id": "end-nashik-s-first-pitch-run",
+  "name": "Nashik's First Pitch Run",
+  "city": "Nashik",
+  "state": "",
+  "zone": "",
+  "sport": "run",
+  "dateText": "3 Jan 2027",
+  "month": "2027-01",
+  "scope": "near-pune",
+  "distances": [],
+  "url": "https://www.endorfin.run/clubs/anabolic-club/events/1aa5c9eb-2950-410d-b95e-c30cf37401a9",
+  "certification": "",
+  "note": "Listed on Endorfin; details per the event page.",
+  "lastChecked": "Checked 2 Jan 2027 on endorfin.run",
+  "source": "endorfin.run",
+  "sources": [
+   "endorfin.run"
   ]
  }
 ]
