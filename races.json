@@ -53,7 +53,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "bajaj-pune-marathon",
@@ -82,7 +82,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "ekal-run-pune-marathon",
@@ -122,9 +122,9 @@
    "5K",
    "3K"
   ],
-  "url": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
+  "url": "https://www.mahamarathon.com/",
   "certification": "WA course cert: \"Pune Maha\" half, 10K and 5K to 2030 (route tbc)",
-  "lastChecked": "Fees re-checked 1 Jan 2027 on the registration page",
+  "lastChecked": "Fees re-checked 2 Jan 2027 on the registration page",
   "note": "Coupon code AK1 for Pune City runners, valid on the 10K and 21K only. Activated 6 October 2026. No expiry or usage limit stated. Distance list differs between manual entry and punerunners - verify.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
@@ -292,7 +292,7 @@
    "geeksonfeet.com/races",
    "endorfin.run"
   ],
-  "ctaLabel": "Race listing on PuneRunners"
+  "ctaLabel": ""
  },
  {
   "id": "tata-steel-world-25k-kolkata",
@@ -627,13 +627,12 @@
   "scope": "india ultra",
   "distances": [
    "50K",
-   "32K",
-   "Ultra"
+   "32K"
   ],
   "url": "https://itra.run/Races/RaceDetails/Red.Stone.Ultra.50km/2026/115734",
   "certification": "Last verified: 2026 edition, ITRA listed",
   "lastChecked": "Last checked 6 Oct 2026",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "hasDiscount": false,
   "source": "punerunners.com/races",
   "zone": "North",
@@ -670,7 +669,7 @@
   "name": "Pune Run for Unity",
   "city": "Pune",
   "state": "Maharashtra",
-  "dateText": "1 Nov 2026 Past race",
+  "dateText": "15 Nov 2026 Past race",
   "month": "2026-11",
   "scope": "pune",
   "distances": [
@@ -712,7 +711,7 @@
    "punerunners.com/races",
    "procam.in"
   ],
-  "ctaLabel": ""
+  "ctaLabel": "Race listing on PuneRunners"
  },
  {
   "id": "run-bhopal-run",
@@ -3171,7 +3170,7 @@
   ],
   "url": "https://indiarunning.com/event/aamchimumbaimarathon03012027-28729",
   "certification": "",
-  "note": "Listed on indiarunning.com (organiser: Omega events).",
+  "note": "Listed on Endorfin; details per the event page.",
   "lastChecked": "Checked 11 Nov 2026 on indiarunning.com",
   "source": "indiarunning.com",
   "sources": [
@@ -4869,7 +4868,7 @@
   ],
   "url": "https://thehellrace.com/the-hell-race/white-sand-ultra/",
   "certification": "",
-  "note": "The Hell Race organiser listing; venue per the race page.",
+  "note": "Listed on the Geeks on Feet race calendar.",
   "lastChecked": "Checked 11 Nov 2026 on thehellrace.com",
   "source": "thehellrace.com",
   "sources": [
